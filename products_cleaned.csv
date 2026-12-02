@@ -1,0 +1,1001 @@
+Product_ID,Product_Name,Category,Cost_Price,Selling_Price,Supplier_ID,Reorder_Level
+P001,Laptop,Electronics,40560,52000,SUP047,21
+P002,Wireless Mouse,Accessories,507,650,SUP017,22
+P003,Keyboard,Accessories,936,1200,SUP024,24
+P004,Monitor,Electronics,9750,12500,SUP034,10
+P005,Printer,Electronics,6630,8500,SUP018,16
+P006,USB Drive,Storage,429,550,SUP049,7
+P007,Headphones,Accessories,1404,1800,SUP042,7
+P008,Webcam,Accessories,1872,2400,SUP027,16
+P009,External Hard Disk,Storage,3276,4200,SUP039,7
+P010,Router,Networking,2184,2800,SUP050,22
+P011,Smartphone,Electronics,14430,18500,SUP023,28
+P012,Tablet,Electronics,17160,22000,SUP023,6
+P013,Power Bank,Accessories,1170,1500,SUP015,21
+P014,Ethernet Cable,Networking,234,300,SUP032,22
+P015,SSD,Storage,4056,5200,SUP046,17
+P016,Memory Card Model 016,Storage,5384,8860,SUP005,14
+P017,Printer Model 017,Electronics,49206,57724,SUP009,30
+P018,Printer Model 018,Electronics,51075,63486,SUP013,18
+P019,Microphone Model 019,Accessories,3650,4848,SUP005,9
+P020,Smartphone Model 020,Electronics,18947,30731,SUP008,13
+P021,Portable SSD Model 021,Storage,10849,13784,SUP022,26
+P022,Router Model 022,Networking,12789,16386,SUP007,30
+P023,Memory Card Model 023,Storage,7056,10814,SUP039,28
+P024,Wi-Fi Adapter Model 024,Networking,14166,17703,SUP045,24
+P025,Mouse Pad Model 025,Accessories,4528,5580,SUP029,10
+P026,Access Point Model 026,Networking,3328,5267,SUP005,5
+P027,Smartphone Model 027,Electronics,24112,36377,SUP041,24
+P028,Access Point Model 028,Networking,9241,14700,SUP008,16
+P029,SSD Model 029,Storage,5452,6971,SUP015,12
+P030,Laptop Model 030,Electronics,30104,34435,SUP035,18
+P031,Access Point Model 031,Networking,8519,10128,SUP012,22
+P032,Power Bank Model 032,Accessories,4700,7815,SUP016,28
+P033,Network Switch Model 033,Networking,11304,15330,SUP017,7
+P034,Projector Model 034,Electronics,51897,72245,SUP040,23
+P035,Smartphone Model 035,Electronics,9174,15088,SUP040,7
+P036,Desk Organizer Model 036,Office Supplies,343,421,SUP035,20
+P037,Smartwatch Model 037,Electronics,34070,52736,SUP018,21
+P038,Pen Set Model 038,Office Supplies,1103,1432,SUP045,28
+P039,Microphone Model 039,Accessories,448,538,SUP041,25
+P040,USB Drive Model 040,Storage,7867,10607,SUP004,29
+P041,Printer Model 041,Electronics,17703,28247,SUP022,30
+P042,File Folder Model 042,Office Supplies,284,364,SUP040,7
+P043,Camera Model 043,Electronics,4692,5765,SUP003,18
+P044,Speaker Model 044,Electronics,9012,13412,SUP018,22
+P045,Speaker Model 045,Electronics,13339,21895,SUP040,9
+P046,Camera Model 046,Electronics,60999,74613,SUP020,28
+P047,SSD Model 047,Storage,6800,8195,SUP046,16
+P048,Pen Set Model 048,Office Supplies,691,1112,SUP027,9
+P049,SSD Model 049,Storage,258,410,SUP049,17
+P050,SSD Model 050,Storage,1989,2436,SUP034,26
+P051,Monitor Model 051,Electronics,54268,71815,SUP036,18
+P052,File Folder Model 052,Office Supplies,1722,2037,SUP017,12
+P053,Mouse Pad Model 053,Accessories,3249,5383,SUP016,23
+P054,Ethernet Cable Model 054,Networking,10736,13588,SUP026,29
+P055,Tablet Model 055,Electronics,20749,26959,SUP025,16
+P056,Notebook Model 056,Office Supplies,209,247,SUP016,10
+P057,Access Point Model 057,Networking,2582,3670,SUP002,21
+P058,Smartphone Model 058,Electronics,39131,55538,SUP020,20
+P059,Desk Organizer Model 059,Office Supplies,450,643,SUP004,11
+P060,Charger Model 060,Accessories,5093,5972,SUP037,23
+P061,Charger Model 061,Accessories,6130,7780,SUP044,18
+P062,SSD Model 062,Storage,5315,7969,SUP034,6
+P063,Tablet Model 063,Electronics,3805,5541,SUP038,5
+P064,Speaker Model 064,Electronics,18228,22518,SUP050,13
+P065,Smartwatch Model 065,Electronics,19252,26408,SUP049,5
+P066,Headphones Model 066,Accessories,175,215,SUP038,15
+P067,Wireless Mouse Model 067,Accessories,3029,3510,SUP038,30
+P068,Wireless Mouse Model 068,Accessories,2902,4333,SUP041,16
+P069,Charger Model 069,Accessories,3351,4628,SUP012,11
+P070,SSD Model 070,Storage,2081,2568,SUP023,17
+P071,Power Bank Model 071,Accessories,5184,6103,SUP049,18
+P072,Projector Model 072,Electronics,4985,6034,SUP045,13
+P073,Wireless Mouse Model 073,Accessories,575,677,SUP040,17
+P074,Charger Model 074,Accessories,287,454,SUP032,22
+P075,Pen Set Model 075,Office Supplies,760,961,SUP042,5
+P076,Memory Card Model 076,Storage,5142,7047,SUP030,12
+P077,Laptop Stand Model 077,Accessories,4956,6673,SUP010,19
+P078,Charger Model 078,Accessories,1642,2377,SUP031,13
+P079,Pen Set Model 079,Office Supplies,1481,1731,SUP017,7
+P080,Scanner Model 080,Electronics,2951,3755,SUP009,10
+P081,Projector Model 081,Electronics,45662,71341,SUP038,9
+P082,Desk Organizer Model 082,Office Supplies,1568,2321,SUP019,14
+P083,External Hard Disk Model 083,Storage,4841,6608,SUP034,21
+P084,Charger Model 084,Accessories,5344,7428,SUP049,12
+P085,USB Drive Model 085,Storage,7404,11725,SUP022,24
+P086,SSD Model 086,Storage,8013,11149,SUP009,11
+P087,Headphones Model 087,Accessories,4345,5904,SUP036,30
+P088,Camera Model 088,Electronics,46187,55242,SUP001,18
+P089,Camera Model 089,Electronics,55996,66618,SUP041,6
+P090,Memory Card Model 090,Storage,4910,7569,SUP025,5
+P091,Memory Card Model 091,Storage,4644,6724,SUP024,5
+P092,Pen Set Model 092,Office Supplies,1307,2070,SUP032,9
+P093,Router Model 093,Networking,681,853,SUP009,28
+P094,Wireless Mouse Model 094,Accessories,764,1166,SUP003,10
+P095,Monitor Model 095,Electronics,44447,52434,SUP045,11
+P096,Charger Model 096,Accessories,2029,2480,SUP010,18
+P097,Network Switch Model 097,Networking,9326,13315,SUP012,25
+P098,USB Drive Model 098,Storage,3935,5342,SUP040,9
+P099,Network Switch Model 099,Networking,3090,4096,SUP049,6
+P100,Smartwatch Model 100,Electronics,25870,30920,SUP016,30
+P101,Laptop Stand Model 101,Accessories,4682,6306,SUP024,24
+P102,USB Hub Model 102,Accessories,3901,5027,SUP016,18
+P103,Wireless Mouse Model 103,Accessories,2132,2702,SUP040,17
+P104,Wi-Fi Adapter Model 104,Networking,8319,13473,SUP025,17
+P105,Memory Card Model 105,Storage,6043,8912,SUP042,24
+P106,Keyboard Model 106,Accessories,2326,2950,SUP003,23
+P107,Printer Paper Model 107,Office Supplies,366,581,SUP013,18
+P108,Printer Paper Model 108,Office Supplies,1010,1209,SUP027,14
+P109,Keyboard Model 109,Accessories,2150,2885,SUP015,10
+P110,Power Bank Model 110,Accessories,3970,6095,SUP045,14
+P111,Speaker Model 111,Electronics,50933,66842,SUP048,17
+P112,Mouse Pad Model 112,Accessories,3554,5199,SUP013,21
+P113,Tablet Model 113,Electronics,7943,9178,SUP019,21
+P114,Ethernet Cable Model 114,Networking,5797,9299,SUP024,20
+P115,Notebook Model 115,Office Supplies,101,146,SUP042,5
+P116,Speaker Model 116,Electronics,43756,69282,SUP023,26
+P117,Pen Set Model 117,Office Supplies,455,662,SUP030,17
+P118,Ethernet Cable Model 118,Networking,13201,16210,SUP047,18
+P119,Router Model 119,Networking,1755,2415,SUP035,8
+P120,Tablet Model 120,Electronics,7296,10457,SUP015,10
+P121,Webcam Model 121,Accessories,281,465,SUP050,17
+P122,USB Hub Model 122,Accessories,4700,6168,SUP027,27
+P123,Printer Model 123,Electronics,20324,27023,SUP013,19
+P124,Network Switch Model 124,Networking,10017,12035,SUP014,8
+P125,Smartphone Model 125,Electronics,24475,31324,SUP042,12
+P126,SSD Model 126,Storage,9494,11737,SUP035,23
+P127,External Hard Disk Model 127,Storage,1504,1818,SUP008,22
+P128,Mouse Pad Model 128,Accessories,1499,2117,SUP002,5
+P129,Webcam Model 129,Accessories,3188,3726,SUP021,11
+P130,Camera Model 130,Electronics,31547,50104,SUP002,22
+P131,Power Bank Model 131,Accessories,3211,4357,SUP008,10
+P132,Mouse Pad Model 132,Accessories,2843,3278,SUP012,13
+P133,Webcam Model 133,Accessories,1916,2237,SUP011,10
+P134,Mouse Pad Model 134,Accessories,5244,6609,SUP021,27
+P135,Wi-Fi Adapter Model 135,Networking,2280,3410,SUP002,5
+P136,Smartwatch Model 136,Electronics,52441,68374,SUP025,23
+P137,Monitor Model 137,Electronics,52552,67223,SUP042,28
+P138,File Folder Model 138,Office Supplies,907,1151,SUP033,19
+P139,Keyboard Model 139,Accessories,249,367,SUP013,12
+P140,File Folder Model 140,Office Supplies,646,848,SUP027,9
+P141,File Folder Model 141,Office Supplies,1503,1745,SUP042,11
+P142,Camera Model 142,Electronics,33760,46091,SUP006,18
+P143,Portable SSD Model 143,Storage,8862,14560,SUP016,20
+P144,USB Drive Model 144,Storage,7386,10223,SUP002,6
+P145,Mouse Pad Model 145,Accessories,556,684,SUP030,9
+P146,Network Switch Model 146,Networking,6814,7803,SUP004,27
+P147,Scanner Model 147,Electronics,39296,51535,SUP032,28
+P148,Tablet Model 148,Electronics,14246,22937,SUP032,5
+P149,Network Switch Model 149,Networking,9671,12687,SUP016,16
+P150,Smartwatch Model 150,Electronics,18734,21753,SUP041,23
+P151,Charger Model 151,Accessories,3465,5388,SUP015,16
+P152,Microphone Model 152,Accessories,2440,2995,SUP045,23
+P153,Webcam Model 153,Accessories,2327,2721,SUP037,30
+P154,Printer Model 154,Electronics,46132,70396,SUP036,9
+P155,Tablet Model 155,Electronics,40130,48055,SUP036,28
+P156,Charger Model 156,Accessories,2216,2893,SUP026,29
+P157,Pen Set Model 157,Office Supplies,1266,2011,SUP003,27
+P158,Ethernet Cable Model 158,Networking,7537,11064,SUP026,17
+P159,Portable SSD Model 159,Storage,6563,8603,SUP041,19
+P160,Laptop Stand Model 160,Accessories,5080,6338,SUP033,5
+P161,Mouse Pad Model 161,Accessories,164,236,SUP041,12
+P162,Laptop Stand Model 162,Accessories,4652,6731,SUP006,10
+P163,Projector Model 163,Electronics,47549,55210,SUP012,15
+P164,File Folder Model 164,Office Supplies,690,1140,SUP027,28
+P165,Headphones Model 165,Accessories,4905,6987,SUP026,21
+P166,Speaker Model 166,Electronics,35001,54385,SUP035,7
+P167,Charger Model 167,Accessories,3910,5099,SUP041,10
+P168,Power Bank Model 168,Accessories,4409,5169,SUP001,24
+P169,Speaker Model 169,Electronics,33554,40703,SUP014,16
+P170,Router Model 170,Networking,3316,5322,SUP034,19
+P171,Keyboard Model 171,Accessories,2413,3216,SUP029,21
+P172,External Hard Disk Model 172,Storage,222,334,SUP040,20
+P173,Keyboard Model 173,Accessories,2532,3540,SUP012,24
+P174,USB Drive Model 174,Storage,2009,2367,SUP027,20
+P175,Mouse Pad Model 175,Accessories,1185,1798,SUP034,16
+P176,Smartwatch Model 176,Electronics,43725,62762,SUP022,28
+P177,Charger Model 177,Accessories,1582,1818,SUP027,22
+P178,File Folder Model 178,Office Supplies,386,581,SUP035,28
+P179,File Folder Model 179,Office Supplies,374,476,SUP037,25
+P180,Monitor Model 180,Electronics,17232,21183,SUP029,13
+P181,USB Drive Model 181,Storage,7803,11393,SUP010,10
+P182,Scanner Model 182,Electronics,3365,4539,SUP003,10
+P183,Network Switch Model 183,Networking,2779,3354,SUP050,8
+P184,Printer Paper Model 184,Office Supplies,1572,1945,SUP041,8
+P185,Portable SSD Model 185,Storage,6353,9746,SUP040,24
+P186,Headphones Model 186,Accessories,3448,5661,SUP026,20
+P187,File Folder Model 187,Office Supplies,103,162,SUP048,17
+P188,External Hard Disk Model 188,Storage,8490,10711,SUP002,10
+P189,Mouse Pad Model 189,Accessories,3485,4740,SUP048,16
+P190,Pen Set Model 190,Office Supplies,866,1376,SUP050,21
+P191,Smartwatch Model 191,Electronics,17581,24751,SUP006,14
+P192,Smartwatch Model 192,Electronics,30631,37332,SUP017,25
+P193,Charger Model 193,Accessories,5090,6393,SUP008,21
+P194,Memory Card Model 194,Storage,3054,3732,SUP009,17
+P195,External Hard Disk Model 195,Storage,4546,5995,SUP031,25
+P196,Projector Model 196,Electronics,13054,19062,SUP044,29
+P197,Scanner Model 197,Electronics,24017,33941,SUP049,6
+P198,Memory Card Model 198,Storage,8122,9371,SUP027,30
+P199,Smartphone Model 199,Electronics,31868,46104,SUP002,16
+P200,Wi-Fi Adapter Model 200,Networking,10129,13986,SUP044,7
+P201,Wi-Fi Adapter Model 201,Networking,998,1253,SUP035,12
+P202,Printer Paper Model 202,Office Supplies,1454,1700,SUP048,26
+P203,Printer Paper Model 203,Office Supplies,1535,1824,SUP037,15
+P204,Charger Model 204,Accessories,4565,6318,SUP037,21
+P205,Camera Model 205,Electronics,24894,29161,SUP048,13
+P206,Scanner Model 206,Electronics,16036,22618,SUP008,26
+P207,Router Model 207,Networking,3986,5406,SUP011,14
+P208,Notebook Model 208,Office Supplies,1668,2139,SUP031,29
+P209,Printer Model 209,Electronics,26015,43194,SUP018,11
+P210,Keyboard Model 210,Accessories,3880,5606,SUP026,25
+P211,Laptop Stand Model 211,Accessories,4999,6205,SUP031,30
+P212,Laptop Model 212,Electronics,44165,65228,SUP024,17
+P213,USB Hub Model 213,Accessories,1434,1711,SUP031,30
+P214,Smartwatch Model 214,Electronics,48187,70079,SUP010,22
+P215,Smartphone Model 215,Electronics,50731,75736,SUP013,24
+P216,Camera Model 216,Electronics,2930,4270,SUP003,29
+P217,Monitor Model 217,Electronics,16689,27022,SUP039,20
+P218,Tablet Model 218,Electronics,31010,36574,SUP026,25
+P219,Power Bank Model 219,Accessories,4187,6109,SUP027,21
+P220,Portable SSD Model 220,Storage,7263,9544,SUP044,11
+P221,Charger Model 221,Accessories,1189,1731,SUP037,15
+P222,USB Drive Model 222,Storage,487,751,SUP024,13
+P223,Webcam Model 223,Accessories,2783,4135,SUP032,14
+P224,Printer Paper Model 224,Office Supplies,116,135,SUP012,23
+P225,Speaker Model 225,Electronics,43522,66313,SUP032,21
+P226,Wireless Mouse Model 226,Accessories,1755,2754,SUP019,29
+P227,USB Drive Model 227,Storage,9139,14494,SUP033,9
+P228,Network Switch Model 228,Networking,11335,14998,SUP030,23
+P229,Mouse Pad Model 229,Accessories,320,527,SUP034,5
+P230,Wi-Fi Adapter Model 230,Networking,5991,8011,SUP033,28
+P231,Smartwatch Model 231,Electronics,55060,77937,SUP048,29
+P232,Laptop Stand Model 232,Accessories,2266,3421,SUP011,14
+P233,Printer Model 233,Electronics,41659,47729,SUP009,20
+P234,External Hard Disk Model 234,Storage,9557,13214,SUP045,12
+P235,Keyboard Model 235,Accessories,5475,6593,SUP036,13
+P236,Speaker Model 236,Electronics,40606,53431,SUP014,22
+P237,Mouse Pad Model 237,Accessories,3732,5323,SUP016,16
+P238,Network Switch Model 238,Networking,5238,5961,SUP028,30
+P239,Pen Set Model 239,Office Supplies,527,629,SUP042,30
+P240,File Folder Model 240,Office Supplies,1569,2431,SUP008,15
+P241,Power Bank Model 241,Accessories,1776,2207,SUP044,13
+P242,Router Model 242,Networking,9810,11417,SUP007,15
+P243,Printer Model 243,Electronics,38645,55782,SUP041,16
+P244,Wi-Fi Adapter Model 244,Networking,2584,4257,SUP011,28
+P245,Monitor Model 245,Electronics,18747,21707,SUP020,11
+P246,Mouse Pad Model 246,Accessories,1895,2540,SUP006,21
+P247,Memory Card Model 247,Storage,6244,8246,SUP034,25
+P248,File Folder Model 248,Office Supplies,1281,2083,SUP043,16
+P249,Webcam Model 249,Accessories,1742,2362,SUP032,10
+P250,Access Point Model 250,Networking,5264,6510,SUP023,21
+P251,Keyboard Model 251,Accessories,610,813,SUP007,10
+P252,Printer Model 252,Electronics,53691,70452,SUP017,22
+P253,Keyboard Model 253,Accessories,2973,4321,SUP009,24
+P254,Desk Organizer Model 254,Office Supplies,350,534,SUP023,28
+P255,USB Hub Model 255,Accessories,1375,1680,SUP033,29
+P256,Network Switch Model 256,Networking,8803,11940,SUP050,9
+P257,Speaker Model 257,Electronics,18875,28779,SUP001,24
+P258,Speaker Model 258,Electronics,7667,11109,SUP026,16
+P259,Printer Model 259,Electronics,56812,77285,SUP027,13
+P260,Smartwatch Model 260,Electronics,25291,34580,SUP049,7
+P261,Laptop Model 261,Electronics,45839,58633,SUP017,17
+P262,File Folder Model 262,Office Supplies,626,728,SUP037,13
+P263,Notebook Model 263,Office Supplies,492,701,SUP042,19
+P264,Ethernet Cable Model 264,Networking,1973,2903,SUP015,20
+P265,Projector Model 265,Electronics,21181,31549,SUP006,11
+P266,Laptop Stand Model 266,Accessories,4893,7154,SUP041,5
+P267,Monitor Model 267,Electronics,19297,22730,SUP028,15
+P268,Tablet Model 268,Electronics,4507,5394,SUP012,21
+P269,Mouse Pad Model 269,Accessories,3181,3711,SUP046,30
+P270,Wi-Fi Adapter Model 270,Networking,5367,7146,SUP002,29
+P271,Monitor Model 271,Electronics,18297,21318,SUP004,21
+P272,Ethernet Cable Model 272,Networking,187,221,SUP023,28
+P273,Portable SSD Model 273,Storage,12078,13905,SUP028,5
+P274,Portable SSD Model 274,Storage,4542,5261,SUP040,29
+P275,Wireless Mouse Model 275,Accessories,4263,5308,SUP034,28
+P276,File Folder Model 276,Office Supplies,218,348,SUP035,18
+P277,Pen Set Model 277,Office Supplies,1452,2026,SUP050,21
+P278,Tablet Model 278,Electronics,3253,4869,SUP038,21
+P279,Projector Model 279,Electronics,4931,5896,SUP026,14
+P280,Tablet Model 280,Electronics,33212,42000,SUP004,28
+P281,Microphone Model 281,Accessories,3113,4960,SUP023,9
+P282,Power Bank Model 282,Accessories,2226,3474,SUP013,6
+P283,Memory Card Model 283,Storage,9799,12275,SUP032,26
+P284,Microphone Model 284,Accessories,3032,3914,SUP043,23
+P285,Tablet Model 285,Electronics,52070,74984,SUP031,5
+P286,Notebook Model 286,Office Supplies,1761,2273,SUP045,17
+P287,Mouse Pad Model 287,Accessories,5114,7432,SUP002,15
+P288,File Folder Model 288,Office Supplies,428,665,SUP006,29
+P289,Scanner Model 289,Electronics,44182,57478,SUP032,18
+P290,Wi-Fi Adapter Model 290,Networking,7755,11728,SUP031,30
+P291,Desk Organizer Model 291,Office Supplies,534,623,SUP025,10
+P292,Laptop Stand Model 292,Accessories,207,295,SUP036,19
+P293,Laptop Stand Model 293,Accessories,2896,3722,SUP038,30
+P294,Charger Model 294,Accessories,1750,2260,SUP010,25
+P295,Headphones Model 295,Accessories,3082,4138,SUP044,14
+P296,Notebook Model 296,Office Supplies,1410,1686,SUP031,23
+P297,Charger Model 297,Accessories,3101,4188,SUP044,6
+P298,Laptop Model 298,Electronics,18741,29821,SUP041,12
+P299,Memory Card Model 299,Storage,6192,9307,SUP044,5
+P300,Power Bank Model 300,Accessories,4343,6349,SUP019,16
+P301,Projector Model 301,Electronics,59589,74642,SUP001,30
+P302,Tablet Model 302,Electronics,45753,61461,SUP004,21
+P303,Pen Set Model 303,Office Supplies,69,110,SUP018,18
+P304,SSD Model 304,Storage,10670,12437,SUP038,13
+P305,Printer Model 305,Electronics,49736,65174,SUP017,8
+P306,Tablet Model 306,Electronics,35467,42174,SUP030,14
+P307,Wireless Mouse Model 307,Accessories,2034,2949,SUP002,5
+P308,Memory Card Model 308,Storage,9000,13441,SUP020,5
+P309,Power Bank Model 309,Accessories,1652,2054,SUP043,28
+P310,Headphones Model 310,Accessories,5348,6138,SUP046,14
+P311,Webcam Model 311,Accessories,719,1061,SUP014,27
+P312,Webcam Model 312,Accessories,2483,3567,SUP020,29
+P313,Power Bank Model 313,Accessories,4096,5779,SUP020,8
+P314,Scanner Model 314,Electronics,41238,57661,SUP043,27
+P315,External Hard Disk Model 315,Storage,8554,12559,SUP016,7
+P316,Keyboard Model 316,Accessories,1431,1939,SUP013,30
+P317,Laptop Stand Model 317,Accessories,4190,5367,SUP033,24
+P318,Headphones Model 318,Accessories,1595,2025,SUP006,26
+P319,SSD Model 319,Storage,10084,13980,SUP022,15
+P320,Monitor Model 320,Electronics,19309,27721,SUP043,7
+P321,Portable SSD Model 321,Storage,8747,12814,SUP007,22
+P322,Printer Model 322,Electronics,13933,21383,SUP013,25
+P323,USB Drive Model 323,Storage,12178,14443,SUP024,25
+P324,External Hard Disk Model 324,Storage,6232,7271,SUP033,15
+P325,Laptop Model 325,Electronics,26399,36037,SUP036,5
+P326,Camera Model 326,Electronics,64942,79719,SUP036,11
+P327,Pen Set Model 327,Office Supplies,594,683,SUP040,6
+P328,Memory Card Model 328,Storage,1112,1369,SUP014,24
+P329,Charger Model 329,Accessories,2183,2761,SUP032,6
+P330,Memory Card Model 330,Storage,10801,14736,SUP013,9
+P331,Smartwatch Model 331,Electronics,61300,69895,SUP034,7
+P332,Wireless Mouse Model 332,Accessories,4497,6573,SUP041,12
+P333,Printer Paper Model 333,Office Supplies,1599,2116,SUP031,7
+P334,SSD Model 334,Storage,7356,8880,SUP036,23
+P335,Laptop Model 335,Electronics,40749,58925,SUP035,23
+P336,Keyboard Model 336,Accessories,2600,3231,SUP042,30
+P337,Speaker Model 337,Electronics,30864,43118,SUP019,13
+P338,Portable SSD Model 338,Storage,1911,2899,SUP031,17
+P339,Laptop Stand Model 339,Accessories,3573,4619,SUP030,29
+P340,Webcam Model 340,Accessories,4302,5786,SUP050,8
+P341,Camera Model 341,Electronics,9875,15934,SUP026,21
+P342,Laptop Model 342,Electronics,3502,4229,SUP022,28
+P343,Wi-Fi Adapter Model 343,Networking,11527,15063,SUP021,26
+P344,Tablet Model 344,Electronics,18037,22189,SUP018,6
+P345,USB Drive Model 345,Storage,7468,9656,SUP021,27
+P346,Projector Model 346,Electronics,8222,12647,SUP004,8
+P347,Wireless Mouse Model 347,Accessories,4123,6650,SUP033,16
+P348,SSD Model 348,Storage,6481,9727,SUP025,11
+P349,Laptop Model 349,Electronics,39089,61839,SUP019,20
+P350,Access Point Model 350,Networking,11306,14989,SUP041,30
+P351,Desk Organizer Model 351,Office Supplies,255,400,SUP009,24
+P352,Projector Model 352,Electronics,3730,4557,SUP027,15
+P353,Smartwatch Model 353,Electronics,6397,7452,SUP020,21
+P354,Smartphone Model 354,Electronics,1916,3067,SUP019,29
+P355,Network Switch Model 355,Networking,7801,9702,SUP004,18
+P356,Pen Set Model 356,Office Supplies,1588,2276,SUP023,18
+P357,Desk Organizer Model 357,Office Supplies,675,955,SUP046,19
+P358,Smartphone Model 358,Electronics,20867,34589,SUP034,27
+P359,Wi-Fi Adapter Model 359,Networking,6057,8497,SUP033,25
+P360,Smartphone Model 360,Electronics,54417,79285,SUP012,10
+P361,Wi-Fi Adapter Model 361,Networking,7316,9457,SUP016,13
+P362,SSD Model 362,Storage,6415,7332,SUP045,17
+P363,External Hard Disk Model 363,Storage,8685,9923,SUP018,29
+P364,Charger Model 364,Accessories,2859,4705,SUP009,29
+P365,Power Bank Model 365,Accessories,754,1082,SUP034,10
+P366,Mouse Pad Model 366,Accessories,1981,2265,SUP022,28
+P367,Printer Paper Model 367,Office Supplies,966,1123,SUP045,22
+P368,Router Model 368,Networking,2312,3327,SUP005,25
+P369,Microphone Model 369,Accessories,5876,6814,SUP012,30
+P370,Tablet Model 370,Electronics,6285,8363,SUP012,29
+P371,Wi-Fi Adapter Model 371,Networking,8368,13210,SUP009,25
+P372,File Folder Model 372,Office Supplies,356,567,SUP012,28
+P373,Projector Model 373,Electronics,46492,54331,SUP018,11
+P374,Smartphone Model 374,Electronics,46574,67593,SUP002,11
+P375,Memory Card Model 375,Storage,11837,14444,SUP019,23
+P376,Ethernet Cable Model 376,Networking,5316,8230,SUP043,8
+P377,Pen Set Model 377,Office Supplies,1031,1464,SUP021,18
+P378,Access Point Model 378,Networking,3821,4472,SUP040,21
+P379,Webcam Model 379,Accessories,3278,3975,SUP022,12
+P380,Webcam Model 380,Accessories,697,933,SUP036,19
+P381,Portable SSD Model 381,Storage,10066,14649,SUP046,26
+P382,Tablet Model 382,Electronics,26606,31492,SUP014,27
+P383,Speaker Model 383,Electronics,32789,54367,SUP026,26
+P384,Power Bank Model 384,Accessories,5315,6213,SUP011,23
+P385,Headphones Model 385,Accessories,169,204,SUP008,17
+P386,External Hard Disk Model 386,Storage,9678,11979,SUP047,13
+P387,External Hard Disk Model 387,Storage,6157,7505,SUP001,13
+P388,Smartwatch Model 388,Electronics,6397,10640,SUP017,15
+P389,Portable SSD Model 389,Storage,3657,5644,SUP002,29
+P390,Projector Model 390,Electronics,5295,6467,SUP026,7
+P391,USB Hub Model 391,Accessories,1892,2551,SUP026,16
+P392,Smartwatch Model 392,Electronics,48631,75230,SUP020,28
+P393,Printer Model 393,Electronics,10759,17577,SUP040,29
+P394,Desk Organizer Model 394,Office Supplies,206,327,SUP037,29
+P395,Printer Model 395,Electronics,39803,60411,SUP040,22
+P396,Smartphone Model 396,Electronics,15926,25131,SUP044,22
+P397,SSD Model 397,Storage,4737,6682,SUP012,26
+P398,Speaker Model 398,Electronics,55699,72186,SUP025,11
+P399,File Folder Model 399,Office Supplies,1595,1828,SUP049,27
+P400,Charger Model 400,Accessories,6033,6946,SUP040,29
+P401,Power Bank Model 401,Accessories,6280,7292,SUP044,11
+P402,Network Switch Model 402,Networking,5913,6817,SUP016,5
+P403,Scanner Model 403,Electronics,29152,40759,SUP047,13
+P404,Camera Model 404,Electronics,1891,2584,SUP019,9
+P405,Power Bank Model 405,Accessories,214,345,SUP020,30
+P406,Ethernet Cable Model 406,Networking,11015,15065,SUP050,18
+P407,Network Switch Model 407,Networking,11063,14332,SUP040,11
+P408,Wi-Fi Adapter Model 408,Networking,8609,10811,SUP002,27
+P409,Power Bank Model 409,Accessories,243,302,SUP023,28
+P410,Notebook Model 410,Office Supplies,2101,2412,SUP024,22
+P411,Desk Organizer Model 411,Office Supplies,1674,2153,SUP043,13
+P412,Desk Organizer Model 412,Office Supplies,1112,1267,SUP036,5
+P413,Portable SSD Model 413,Storage,3978,4560,SUP023,5
+P414,Pen Set Model 414,Office Supplies,1428,1752,SUP008,7
+P415,Router Model 415,Networking,13255,15895,SUP038,23
+P416,External Hard Disk Model 416,Storage,4218,5027,SUP026,15
+P417,Printer Model 417,Electronics,47375,76621,SUP044,23
+P418,Wireless Mouse Model 418,Accessories,3075,4034,SUP006,16
+P419,Wireless Mouse Model 419,Accessories,4810,5649,SUP048,6
+P420,USB Hub Model 420,Accessories,2218,3330,SUP032,23
+P421,Laptop Model 421,Electronics,61239,76878,SUP040,16
+P422,Webcam Model 422,Accessories,3894,5151,SUP046,5
+P423,Network Switch Model 423,Networking,8060,11447,SUP008,18
+P424,Microphone Model 424,Accessories,1604,1851,SUP035,26
+P425,Router Model 425,Networking,14096,17757,SUP004,5
+P426,Printer Model 426,Electronics,32273,44039,SUP043,28
+P427,Printer Model 427,Electronics,40626,52402,SUP015,6
+P428,Tablet Model 428,Electronics,58809,74963,SUP043,9
+P429,Laptop Model 429,Electronics,46705,75888,SUP015,18
+P430,Speaker Model 430,Electronics,32851,49296,SUP034,30
+P431,Tablet Model 431,Electronics,56749,67815,SUP024,27
+P432,Power Bank Model 432,Accessories,1210,1423,SUP015,27
+P433,External Hard Disk Model 433,Storage,4102,5087,SUP023,11
+P434,USB Hub Model 434,Accessories,767,886,SUP029,14
+P435,Tablet Model 435,Electronics,37494,55455,SUP032,5
+P436,Printer Model 436,Electronics,6027,8022,SUP028,30
+P437,SSD Model 437,Storage,1152,1417,SUP007,13
+P438,USB Hub Model 438,Accessories,3394,4670,SUP010,17
+P439,Laptop Model 439,Electronics,41793,59154,SUP010,7
+P440,Memory Card Model 440,Storage,8019,11947,SUP011,18
+P441,Projector Model 441,Electronics,19327,25392,SUP005,5
+P442,Smartwatch Model 442,Electronics,58026,69959,SUP015,24
+P443,USB Drive Model 443,Storage,10814,14543,SUP008,9
+P444,USB Drive Model 444,Storage,5802,6601,SUP040,27
+P445,Charger Model 445,Accessories,4764,7336,SUP013,30
+P446,Camera Model 446,Electronics,19668,23306,SUP041,22
+P447,Scanner Model 447,Electronics,15074,22968,SUP038,12
+P448,Wi-Fi Adapter Model 448,Networking,4051,4848,SUP046,22
+P449,Laptop Stand Model 449,Accessories,1714,2443,SUP024,8
+P450,External Hard Disk Model 450,Storage,9049,11588,SUP024,12
+P451,Speaker Model 451,Electronics,35264,44867,SUP029,5
+P452,Memory Card Model 452,Storage,518,621,SUP046,11
+P453,File Folder Model 453,Office Supplies,690,894,SUP015,6
+P454,Pen Set Model 454,Office Supplies,1064,1259,SUP020,20
+P455,Webcam Model 455,Accessories,1205,1474,SUP044,18
+P456,Power Bank Model 456,Accessories,766,1165,SUP021,13
+P457,Printer Paper Model 457,Office Supplies,1386,2293,SUP012,9
+P458,Scanner Model 458,Electronics,13784,17201,SUP001,22
+P459,Tablet Model 459,Electronics,23803,34338,SUP043,21
+P460,Smartwatch Model 460,Electronics,50778,75617,SUP027,15
+P461,Notebook Model 461,Office Supplies,799,1280,SUP045,9
+P462,Smartphone Model 462,Electronics,10281,14083,SUP019,9
+P463,Wi-Fi Adapter Model 463,Networking,2003,2695,SUP050,11
+P464,Pen Set Model 464,Office Supplies,785,967,SUP021,27
+P465,File Folder Model 465,Office Supplies,1019,1571,SUP049,10
+P466,Network Switch Model 466,Networking,10516,14575,SUP042,30
+P467,Router Model 467,Networking,13367,17345,SUP044,17
+P468,External Hard Disk Model 468,Storage,4424,5560,SUP026,5
+P469,Ethernet Cable Model 469,Networking,10017,12283,SUP016,19
+P470,Speaker Model 470,Electronics,21483,31005,SUP049,16
+P471,Smartphone Model 471,Electronics,7628,10461,SUP022,13
+P472,Smartphone Model 472,Electronics,50453,65584,SUP025,13
+P473,SSD Model 473,Storage,5515,8283,SUP032,27
+P474,Access Point Model 474,Networking,797,1110,SUP049,30
+P475,Power Bank Model 475,Accessories,3340,4294,SUP002,26
+P476,Keyboard Model 476,Accessories,3891,5712,SUP041,19
+P477,Speaker Model 477,Electronics,36064,58671,SUP027,11
+P478,Smartwatch Model 478,Electronics,27907,33327,SUP007,29
+P479,Network Switch Model 479,Networking,348,405,SUP030,19
+P480,Printer Model 480,Electronics,17998,25834,SUP002,20
+P481,Portable SSD Model 481,Storage,8327,10911,SUP006,16
+P482,Ethernet Cable Model 482,Networking,13275,16464,SUP022,18
+P483,Ethernet Cable Model 483,Networking,8859,11478,SUP023,19
+P484,Projector Model 484,Electronics,5779,6633,SUP008,17
+P485,Portable SSD Model 485,Storage,8564,10159,SUP030,13
+P486,Power Bank Model 486,Accessories,2037,3110,SUP039,21
+P487,File Folder Model 487,Office Supplies,1506,2260,SUP012,23
+P488,Headphones Model 488,Accessories,6457,7937,SUP045,25
+P489,Router Model 489,Networking,3029,4321,SUP015,24
+P490,Webcam Model 490,Accessories,1646,2193,SUP008,29
+P491,Power Bank Model 491,Accessories,2850,4684,SUP043,20
+P492,Smartwatch Model 492,Electronics,12650,19331,SUP021,26
+P493,Router Model 493,Networking,3384,5461,SUP026,20
+P494,Microphone Model 494,Accessories,3090,3628,SUP004,13
+P495,USB Drive Model 495,Storage,2213,3130,SUP022,18
+P496,Headphones Model 496,Accessories,2362,3260,SUP024,20
+P497,Mouse Pad Model 497,Accessories,4969,6887,SUP031,12
+P498,Ethernet Cable Model 498,Networking,10017,13828,SUP033,29
+P499,File Folder Model 499,Office Supplies,277,440,SUP025,24
+P500,Laptop Model 500,Electronics,45274,51868,SUP050,5
+P501,USB Drive Model 501,Storage,1822,2275,SUP046,12
+P502,Laptop Stand Model 502,Accessories,3550,4052,SUP048,24
+P503,File Folder Model 503,Office Supplies,1205,1713,SUP033,29
+P504,Router Model 504,Networking,502,728,SUP038,23
+P505,Wi-Fi Adapter Model 505,Networking,211,308,SUP037,30
+P506,File Folder Model 506,Office Supplies,735,843,SUP032,18
+P507,Portable SSD Model 507,Storage,2871,4441,SUP028,13
+P508,Laptop Model 508,Electronics,42524,66037,SUP029,10
+P509,Notebook Model 509,Office Supplies,193,225,SUP004,11
+P510,USB Drive Model 510,Storage,11200,14924,SUP042,16
+P511,Desk Organizer Model 511,Office Supplies,1864,2499,SUP044,22
+P512,Pen Set Model 512,Office Supplies,25,33,SUP050,5
+P513,SSD Model 513,Storage,7403,9034,SUP033,28
+P514,Notebook Model 514,Office Supplies,1086,1769,SUP032,25
+P515,Laptop Model 515,Electronics,6753,11086,SUP043,27
+P516,Memory Card Model 516,Storage,3912,6249,SUP031,29
+P517,Wireless Mouse Model 517,Accessories,6543,7867,SUP046,9
+P518,SSD Model 518,Storage,2300,3169,SUP045,12
+P519,Tablet Model 519,Electronics,32918,41972,SUP045,6
+P520,External Hard Disk Model 520,Storage,9445,13415,SUP040,12
+P521,Projector Model 521,Electronics,8848,12343,SUP007,8
+P522,USB Hub Model 522,Accessories,1008,1626,SUP011,25
+P523,Access Point Model 523,Networking,9872,14357,SUP036,12
+P524,Charger Model 524,Accessories,3233,5175,SUP040,28
+P525,Camera Model 525,Electronics,41532,48474,SUP025,28
+P526,Microphone Model 526,Accessories,1431,2282,SUP007,14
+P527,SSD Model 527,Storage,10809,14828,SUP047,15
+P528,Charger Model 528,Accessories,2459,3806,SUP038,16
+P529,Tablet Model 529,Electronics,54372,76724,SUP044,15
+P530,Printer Paper Model 530,Office Supplies,1682,2474,SUP032,23
+P531,Portable SSD Model 531,Storage,6806,10518,SUP027,18
+P532,Network Switch Model 532,Networking,10533,14640,SUP021,13
+P533,Headphones Model 533,Accessories,2895,3663,SUP030,18
+P534,Monitor Model 534,Electronics,51690,64309,SUP046,6
+P535,Laptop Stand Model 535,Accessories,4704,6349,SUP042,24
+P536,Projector Model 536,Electronics,7778,11957,SUP026,15
+P537,Scanner Model 537,Electronics,13454,21644,SUP035,11
+P538,Ethernet Cable Model 538,Networking,12653,16884,SUP006,28
+P539,Monitor Model 539,Electronics,25852,34980,SUP005,8
+P540,Notebook Model 540,Office Supplies,1156,1548,SUP041,18
+P541,Webcam Model 541,Accessories,4214,5081,SUP036,5
+P542,SSD Model 542,Storage,2640,3126,SUP009,7
+P543,Smartphone Model 543,Electronics,47801,59169,SUP024,18
+P544,Mouse Pad Model 544,Accessories,4161,4730,SUP012,14
+P545,Smartphone Model 545,Electronics,9658,11274,SUP010,10
+P546,Projector Model 546,Electronics,49696,78968,SUP034,27
+P547,Router Model 547,Networking,1776,2514,SUP038,25
+P548,Scanner Model 548,Electronics,9952,14549,SUP043,29
+P549,Projector Model 549,Electronics,33614,40237,SUP021,21
+P550,Memory Card Model 550,Storage,10726,13726,SUP003,24
+P551,Ethernet Cable Model 551,Networking,2492,3111,SUP022,18
+P552,Printer Model 552,Electronics,58045,72735,SUP004,16
+P553,Keyboard Model 553,Accessories,2926,4345,SUP023,22
+P554,USB Hub Model 554,Accessories,827,1164,SUP029,20
+P555,Mouse Pad Model 555,Accessories,1378,1858,SUP016,9
+P556,Portable SSD Model 556,Storage,6624,9261,SUP049,7
+P557,Ethernet Cable Model 557,Networking,4078,5504,SUP036,28
+P558,Charger Model 558,Accessories,231,337,SUP003,24
+P559,Network Switch Model 559,Networking,12225,17370,SUP046,22
+P560,Network Switch Model 560,Networking,594,698,SUP015,28
+P561,Keyboard Model 561,Accessories,5754,7273,SUP010,27
+P562,Network Switch Model 562,Networking,2055,2798,SUP044,10
+P563,Printer Paper Model 563,Office Supplies,1279,2049,SUP015,21
+P564,Wi-Fi Adapter Model 564,Networking,11124,13727,SUP036,10
+P565,Tablet Model 565,Electronics,29132,36996,SUP029,7
+P566,Power Bank Model 566,Accessories,1403,1643,SUP037,8
+P567,USB Drive Model 567,Storage,4113,5124,SUP003,22
+P568,Microphone Model 568,Accessories,5783,6942,SUP029,19
+P569,Camera Model 569,Electronics,64151,77150,SUP044,26
+P570,Laptop Stand Model 570,Accessories,3721,6050,SUP049,6
+P571,USB Hub Model 571,Accessories,1206,1807,SUP023,14
+P572,SSD Model 572,Storage,6656,10424,SUP031,10
+P573,Memory Card Model 573,Storage,7329,10483,SUP028,28
+P574,Wi-Fi Adapter Model 574,Networking,10239,16843,SUP031,20
+P575,External Hard Disk Model 575,Storage,6022,7393,SUP022,23
+P576,Monitor Model 576,Electronics,61413,74279,SUP036,16
+P577,Laptop Model 577,Electronics,23396,37733,SUP033,8
+P578,USB Hub Model 578,Accessories,1523,2024,SUP004,20
+P579,Laptop Stand Model 579,Accessories,3798,4332,SUP013,26
+P580,External Hard Disk Model 580,Storage,4799,6931,SUP050,23
+P581,Headphones Model 581,Accessories,729,870,SUP034,26
+P582,Smartphone Model 582,Electronics,12722,17902,SUP025,11
+P583,Charger Model 583,Accessories,876,1150,SUP031,22
+P584,Access Point Model 584,Networking,10193,14989,SUP005,27
+P585,Laptop Model 585,Electronics,5760,8543,SUP047,5
+P586,Keyboard Model 586,Accessories,2043,2540,SUP047,10
+P587,Camera Model 587,Electronics,20781,28829,SUP028,30
+P588,File Folder Model 588,Office Supplies,991,1151,SUP040,12
+P589,Desk Organizer Model 589,Office Supplies,1596,2075,SUP031,29
+P590,File Folder Model 590,Office Supplies,1476,2207,SUP043,12
+P591,Smartphone Model 591,Electronics,31089,37940,SUP023,29
+P592,Printer Model 592,Electronics,2456,4090,SUP040,18
+P593,Charger Model 593,Accessories,4479,6885,SUP020,21
+P594,Keyboard Model 594,Accessories,2667,3841,SUP015,28
+P595,Headphones Model 595,Accessories,2046,3193,SUP025,29
+P596,Wi-Fi Adapter Model 596,Networking,12207,15720,SUP050,29
+P597,Mouse Pad Model 597,Accessories,1892,2667,SUP025,25
+P598,Tablet Model 598,Electronics,54288,70195,SUP015,24
+P599,Webcam Model 599,Accessories,1772,2043,SUP043,20
+P600,File Folder Model 600,Office Supplies,1702,2442,SUP044,17
+P601,Printer Model 601,Electronics,6260,7498,SUP023,22
+P602,Ethernet Cable Model 602,Networking,762,1075,SUP031,18
+P603,Power Bank Model 603,Accessories,1941,2287,SUP020,17
+P604,Router Model 604,Networking,718,904,SUP015,17
+P605,Access Point Model 605,Networking,4644,5310,SUP023,30
+P606,Mouse Pad Model 606,Accessories,2530,3373,SUP012,9
+P607,Mouse Pad Model 607,Accessories,5894,7609,SUP021,6
+P608,Laptop Stand Model 608,Accessories,484,587,SUP041,21
+P609,Smartphone Model 609,Electronics,61769,74059,SUP032,18
+P610,Charger Model 610,Accessories,5209,7479,SUP003,9
+P611,Notebook Model 611,Office Supplies,467,727,SUP025,13
+P612,Laptop Model 612,Electronics,3303,4875,SUP007,20
+P613,Wireless Mouse Model 613,Accessories,114,186,SUP015,23
+P614,Laptop Model 614,Electronics,9904,12139,SUP039,30
+P615,Laptop Model 615,Electronics,42236,54297,SUP045,28
+P616,Charger Model 616,Accessories,3502,5653,SUP022,30
+P617,Monitor Model 617,Electronics,32705,37484,SUP018,17
+P618,Pen Set Model 618,Office Supplies,1759,2495,SUP004,13
+P619,Access Point Model 619,Networking,11329,15911,SUP017,12
+P620,SSD Model 620,Storage,4389,7102,SUP044,27
+P621,Wireless Mouse Model 621,Accessories,6373,7941,SUP019,8
+P622,Charger Model 622,Accessories,3957,5711,SUP012,23
+P623,Projector Model 623,Electronics,53812,61400,SUP001,11
+P624,Pen Set Model 624,Office Supplies,340,477,SUP008,30
+P625,Printer Paper Model 625,Office Supplies,262,315,SUP044,13
+P626,Speaker Model 626,Electronics,43257,54498,SUP024,21
+P627,SSD Model 627,Storage,3403,4896,SUP020,6
+P628,Scanner Model 628,Electronics,36823,60771,SUP005,17
+P629,Projector Model 629,Electronics,48039,68247,SUP034,18
+P630,Desk Organizer Model 630,Office Supplies,1504,1987,SUP013,24
+P631,SSD Model 631,Storage,5189,6096,SUP038,18
+P632,Smartphone Model 632,Electronics,36158,46232,SUP043,28
+P633,Speaker Model 633,Electronics,12336,16374,SUP006,25
+P634,Keyboard Model 634,Accessories,4509,6485,SUP030,24
+P635,Speaker Model 635,Electronics,33334,51570,SUP013,13
+P636,Access Point Model 636,Networking,1105,1345,SUP002,25
+P637,Access Point Model 637,Networking,4972,6416,SUP017,20
+P638,Printer Paper Model 638,Office Supplies,1093,1422,SUP044,5
+P639,Mouse Pad Model 639,Accessories,2377,3951,SUP047,10
+P640,Monitor Model 640,Electronics,16700,25198,SUP005,24
+P641,External Hard Disk Model 641,Storage,8864,12207,SUP030,13
+P642,Ethernet Cable Model 642,Networking,11009,16461,SUP017,8
+P643,Speaker Model 643,Electronics,24901,28307,SUP034,24
+P644,Desk Organizer Model 644,Office Supplies,1426,1762,SUP008,5
+P645,Router Model 645,Networking,4978,5831,SUP006,29
+P646,Smartphone Model 646,Electronics,11252,15397,SUP033,28
+P647,Mouse Pad Model 647,Accessories,1640,2358,SUP044,14
+P648,Wireless Mouse Model 648,Accessories,5919,6966,SUP033,22
+P649,Ethernet Cable Model 649,Networking,3801,6138,SUP024,25
+P650,Smartwatch Model 650,Electronics,29342,41296,SUP009,24
+P651,Tablet Model 651,Electronics,33024,43293,SUP045,25
+P652,Webcam Model 652,Accessories,3319,3923,SUP019,29
+P653,Scanner Model 653,Electronics,41042,47262,SUP019,27
+P654,Access Point Model 654,Networking,11716,16377,SUP043,24
+P655,Laptop Model 655,Electronics,24795,30544,SUP029,17
+P656,Monitor Model 656,Electronics,25362,39132,SUP022,21
+P657,External Hard Disk Model 657,Storage,8065,11695,SUP020,11
+P658,Pen Set Model 658,Office Supplies,1109,1621,SUP039,11
+P659,SSD Model 659,Storage,10360,14334,SUP016,6
+P660,Smartphone Model 660,Electronics,44866,70099,SUP048,20
+P661,Monitor Model 661,Electronics,8923,13963,SUP028,8
+P662,Desk Organizer Model 662,Office Supplies,201,256,SUP039,14
+P663,Router Model 663,Networking,7548,11208,SUP015,19
+P664,Pen Set Model 664,Office Supplies,350,510,SUP042,28
+P665,SSD Model 665,Storage,7809,9309,SUP035,6
+P666,Pen Set Model 666,Office Supplies,92,145,SUP022,22
+P667,Wi-Fi Adapter Model 667,Networking,10659,13567,SUP040,8
+P668,Printer Model 668,Electronics,46355,58107,SUP038,6
+P669,Power Bank Model 669,Accessories,5406,7230,SUP028,7
+P670,USB Drive Model 670,Storage,1202,1418,SUP028,27
+P671,Scanner Model 671,Electronics,5115,6485,SUP020,14
+P672,Notebook Model 672,Office Supplies,324,383,SUP034,28
+P673,SSD Model 673,Storage,7113,10993,SUP045,10
+P674,External Hard Disk Model 674,Storage,9710,11998,SUP038,25
+P675,Microphone Model 675,Accessories,4964,7641,SUP010,15
+P676,Microphone Model 676,Accessories,3705,5907,SUP043,15
+P677,Desk Organizer Model 677,Office Supplies,1233,1667,SUP042,23
+P678,Network Switch Model 678,Networking,1162,1515,SUP006,18
+P679,File Folder Model 679,Office Supplies,1236,1783,SUP031,6
+P680,Memory Card Model 680,Storage,4200,6337,SUP021,27
+P681,Webcam Model 681,Accessories,3567,5632,SUP001,27
+P682,Tablet Model 682,Electronics,19400,23551,SUP039,24
+P683,External Hard Disk Model 683,Storage,5351,6579,SUP033,30
+P684,Wireless Mouse Model 684,Accessories,3114,4723,SUP006,15
+P685,External Hard Disk Model 685,Storage,5982,9101,SUP050,20
+P686,Smartwatch Model 686,Electronics,46373,56916,SUP005,9
+P687,Power Bank Model 687,Accessories,1865,2732,SUP008,6
+P688,Projector Model 688,Electronics,27177,35921,SUP031,5
+P689,Mouse Pad Model 689,Accessories,4153,5727,SUP040,21
+P690,Laptop Stand Model 690,Accessories,3122,3733,SUP014,24
+P691,Microphone Model 691,Accessories,1575,2116,SUP042,30
+P692,Portable SSD Model 692,Storage,9325,12097,SUP021,29
+P693,Speaker Model 693,Electronics,64232,76577,SUP001,18
+P694,Keyboard Model 694,Accessories,2102,3262,SUP017,8
+P695,File Folder Model 695,Office Supplies,221,334,SUP033,6
+P696,Wireless Mouse Model 696,Accessories,175,251,SUP049,5
+P697,Pen Set Model 697,Office Supplies,1110,1325,SUP017,8
+P698,Smartphone Model 698,Electronics,48476,75577,SUP049,30
+P699,Tablet Model 699,Electronics,35377,56788,SUP041,10
+P700,Webcam Model 700,Accessories,2446,2820,SUP004,14
+P701,USB Hub Model 701,Accessories,1841,2555,SUP022,5
+P702,Webcam Model 702,Accessories,1064,1605,SUP002,17
+P703,USB Hub Model 703,Accessories,1736,2205,SUP040,9
+P704,Printer Paper Model 704,Office Supplies,414,585,SUP018,24
+P705,Desk Organizer Model 705,Office Supplies,367,462,SUP046,22
+P706,Printer Paper Model 706,Office Supplies,117,193,SUP018,5
+P707,Wi-Fi Adapter Model 707,Networking,2750,3651,SUP041,5
+P708,Network Switch Model 708,Networking,9674,16114,SUP007,23
+P709,Printer Model 709,Electronics,37154,50462,SUP003,16
+P710,Laptop Stand Model 710,Accessories,2589,3681,SUP027,15
+P711,Ethernet Cable Model 711,Networking,2844,4396,SUP007,6
+P712,Smartwatch Model 712,Electronics,52904,67286,SUP001,9
+P713,Charger Model 713,Accessories,4341,7140,SUP025,25
+P714,Projector Model 714,Electronics,37645,53433,SUP002,9
+P715,Laptop Model 715,Electronics,24619,39564,SUP017,9
+P716,Microphone Model 716,Accessories,1479,1692,SUP021,24
+P717,Printer Model 717,Electronics,51338,76472,SUP033,13
+P718,Printer Model 718,Electronics,23536,33560,SUP019,19
+P719,Memory Card Model 719,Storage,5722,9333,SUP022,12
+P720,Smartphone Model 720,Electronics,16483,19103,SUP006,21
+P721,Laptop Model 721,Electronics,4561,7492,SUP015,30
+P722,Scanner Model 722,Electronics,31076,40193,SUP033,30
+P723,Laptop Stand Model 723,Accessories,3210,4096,SUP050,7
+P724,Laptop Stand Model 724,Accessories,3918,5850,SUP005,30
+P725,Router Model 725,Networking,220,356,SUP023,26
+P726,USB Hub Model 726,Accessories,1979,2753,SUP018,27
+P727,External Hard Disk Model 727,Storage,10417,12414,SUP022,14
+P728,Projector Model 728,Electronics,21035,26165,SUP003,8
+P729,USB Drive Model 729,Storage,423,572,SUP012,5
+P730,Wireless Mouse Model 730,Accessories,3303,4641,SUP020,11
+P731,Memory Card Model 731,Storage,5390,6335,SUP041,9
+P732,Scanner Model 732,Electronics,48067,60975,SUP009,7
+P733,Projector Model 733,Electronics,2935,3370,SUP027,16
+P734,Camera Model 734,Electronics,41771,65107,SUP042,9
+P735,Printer Paper Model 735,Office Supplies,432,523,SUP032,5
+P736,Speaker Model 736,Electronics,28968,36020,SUP020,5
+P737,Camera Model 737,Electronics,55950,74739,SUP032,6
+P738,Projector Model 738,Electronics,61064,75569,SUP018,20
+P739,Access Point Model 739,Networking,1695,2188,SUP020,15
+P740,Portable SSD Model 740,Storage,11724,14952,SUP005,6
+P741,Pen Set Model 741,Office Supplies,617,840,SUP002,30
+P742,Notebook Model 742,Office Supplies,723,824,SUP004,8
+P743,Printer Paper Model 743,Office Supplies,938,1344,SUP007,11
+P744,Smartwatch Model 744,Electronics,30886,41998,SUP021,15
+P745,Router Model 745,Networking,1296,1951,SUP036,21
+P746,Pen Set Model 746,Office Supplies,463,657,SUP004,21
+P747,Smartphone Model 747,Electronics,53135,65855,SUP010,7
+P748,Desk Organizer Model 748,Office Supplies,1278,1638,SUP006,6
+P749,Router Model 749,Networking,4221,5555,SUP048,27
+P750,Pen Set Model 750,Office Supplies,1773,2422,SUP044,26
+P751,Headphones Model 751,Accessories,745,1017,SUP035,7
+P752,Desk Organizer Model 752,Office Supplies,860,1387,SUP020,11
+P753,Notebook Model 753,Office Supplies,574,728,SUP037,25
+P754,Monitor Model 754,Electronics,26935,39174,SUP023,17
+P755,Wi-Fi Adapter Model 755,Networking,1308,2172,SUP022,5
+P756,Projector Model 756,Electronics,3440,5343,SUP040,26
+P757,File Folder Model 757,Office Supplies,853,1385,SUP027,27
+P758,Wireless Mouse Model 758,Accessories,4679,5485,SUP046,22
+P759,Laptop Model 759,Electronics,47084,64571,SUP038,19
+P760,Keyboard Model 760,Accessories,1406,2020,SUP030,14
+P761,Printer Paper Model 761,Office Supplies,1141,1803,SUP026,24
+P762,Scanner Model 762,Electronics,15524,22737,SUP031,21
+P763,Laptop Model 763,Electronics,57794,77376,SUP033,19
+P764,Smartwatch Model 764,Electronics,51512,70931,SUP028,9
+P765,File Folder Model 765,Office Supplies,769,1143,SUP027,5
+P766,Smartphone Model 766,Electronics,53393,67456,SUP007,5
+P767,Printer Paper Model 767,Office Supplies,1674,2104,SUP023,29
+P768,Memory Card Model 768,Storage,2273,2621,SUP047,26
+P769,Mouse Pad Model 769,Accessories,2387,3819,SUP032,16
+P770,Webcam Model 770,Accessories,4575,5843,SUP029,18
+P771,Printer Model 771,Electronics,56900,71097,SUP035,23
+P772,Monitor Model 772,Electronics,17544,21937,SUP041,9
+P773,Portable SSD Model 773,Storage,6162,7904,SUP022,29
+P774,Speaker Model 774,Electronics,21040,25702,SUP041,20
+P775,Smartwatch Model 775,Electronics,50596,78146,SUP009,28
+P776,Printer Model 776,Electronics,42527,48931,SUP022,19
+P777,File Folder Model 777,Office Supplies,472,715,SUP033,21
+P778,Camera Model 778,Electronics,28016,39706,SUP039,23
+P779,Memory Card Model 779,Storage,1198,1820,SUP001,7
+P780,Tablet Model 780,Electronics,3674,4839,SUP001,24
+P781,Printer Paper Model 781,Office Supplies,1509,1854,SUP015,24
+P782,Access Point Model 782,Networking,5185,6591,SUP014,9
+P783,Scanner Model 783,Electronics,33768,46805,SUP034,12
+P784,Webcam Model 784,Accessories,619,908,SUP024,30
+P785,Smartwatch Model 785,Electronics,26777,31080,SUP021,16
+P786,Laptop Stand Model 786,Accessories,1513,2004,SUP050,8
+P787,Microphone Model 787,Accessories,4505,6650,SUP031,19
+P788,Camera Model 788,Electronics,53025,77790,SUP002,17
+P789,Tablet Model 789,Electronics,41457,64475,SUP014,24
+P790,Keyboard Model 790,Accessories,1570,1789,SUP026,14
+P791,Smartphone Model 791,Electronics,39618,52771,SUP020,14
+P792,Wireless Mouse Model 792,Accessories,1100,1428,SUP018,17
+P793,SSD Model 793,Storage,9924,13593,SUP030,23
+P794,Laptop Model 794,Electronics,53763,76510,SUP021,25
+P795,Smartphone Model 795,Electronics,17157,22165,SUP020,24
+P796,Memory Card Model 796,Storage,2973,3580,SUP026,12
+P797,Speaker Model 797,Electronics,45394,63171,SUP006,25
+P798,Keyboard Model 798,Accessories,1403,2319,SUP035,14
+P799,Monitor Model 799,Electronics,37991,59209,SUP023,12
+P800,Mouse Pad Model 800,Accessories,3308,5170,SUP046,8
+P801,Scanner Model 801,Electronics,41268,47400,SUP002,19
+P802,Access Point Model 802,Networking,7782,11573,SUP001,5
+P803,Printer Model 803,Electronics,26885,36232,SUP038,13
+P804,Headphones Model 804,Accessories,4038,6114,SUP019,18
+P805,Projector Model 805,Electronics,30526,48509,SUP027,30
+P806,File Folder Model 806,Office Supplies,253,373,SUP041,25
+P807,Power Bank Model 807,Accessories,5427,6236,SUP004,26
+P808,Smartphone Model 808,Electronics,35213,51577,SUP029,29
+P809,Keyboard Model 809,Accessories,4009,5101,SUP019,22
+P810,Camera Model 810,Electronics,53167,79112,SUP009,6
+P811,Portable SSD Model 811,Storage,7618,10745,SUP040,12
+P812,Pen Set Model 812,Office Supplies,875,1149,SUP042,30
+P813,Laptop Stand Model 813,Accessories,2731,3624,SUP026,21
+P814,External Hard Disk Model 814,Storage,2872,4022,SUP039,10
+P815,Keyboard Model 815,Accessories,4501,7317,SUP038,6
+P816,Network Switch Model 816,Networking,13310,17791,SUP005,23
+P817,Portable SSD Model 817,Storage,5370,7487,SUP002,7
+P818,File Folder Model 818,Office Supplies,1406,2149,SUP014,12
+P819,Projector Model 819,Electronics,67903,79450,SUP041,9
+P820,Desk Organizer Model 820,Office Supplies,769,1042,SUP029,10
+P821,Smartwatch Model 821,Electronics,38813,45918,SUP046,27
+P822,Notebook Model 822,Office Supplies,650,754,SUP029,27
+P823,USB Hub Model 823,Accessories,4693,5984,SUP040,12
+P824,USB Hub Model 824,Accessories,1510,1864,SUP016,15
+P825,Notebook Model 825,Office Supplies,1316,2009,SUP003,6
+P826,Scanner Model 826,Electronics,46640,57818,SUP003,29
+P827,USB Hub Model 827,Accessories,3323,4034,SUP050,19
+P828,Charger Model 828,Accessories,4284,5958,SUP007,10
+P829,Scanner Model 829,Electronics,46271,66358,SUP030,20
+P830,Camera Model 830,Electronics,48235,74315,SUP035,8
+P831,SSD Model 831,Storage,9077,11168,SUP018,11
+P832,Scanner Model 832,Electronics,35201,54724,SUP012,27
+P833,Smartwatch Model 833,Electronics,35417,56179,SUP016,17
+P834,Printer Paper Model 834,Office Supplies,775,1135,SUP028,11
+P835,Pen Set Model 835,Office Supplies,1578,2383,SUP025,14
+P836,USB Drive Model 836,Storage,8860,13335,SUP028,5
+P837,Projector Model 837,Electronics,48722,70102,SUP032,30
+P838,Camera Model 838,Electronics,45165,52741,SUP023,13
+P839,Access Point Model 839,Networking,2434,3260,SUP004,28
+P840,Mouse Pad Model 840,Accessories,2646,3546,SUP015,17
+P841,Ethernet Cable Model 841,Networking,3333,5123,SUP032,9
+P842,Wi-Fi Adapter Model 842,Networking,2819,4247,SUP008,29
+P843,Monitor Model 843,Electronics,20878,25487,SUP046,12
+P844,Projector Model 844,Electronics,11581,16584,SUP036,14
+P845,External Hard Disk Model 845,Storage,5628,7151,SUP032,12
+P846,Smartphone Model 846,Electronics,42376,66489,SUP004,21
+P847,Ethernet Cable Model 847,Networking,12378,15172,SUP040,28
+P848,Mouse Pad Model 848,Accessories,5758,7363,SUP009,17
+P849,Network Switch Model 849,Networking,943,1429,SUP004,9
+P850,Pen Set Model 850,Office Supplies,1223,1433,SUP039,12
+P851,File Folder Model 851,Office Supplies,1782,2497,SUP021,27
+P852,Smartwatch Model 852,Electronics,6501,10527,SUP005,7
+P853,Projector Model 853,Electronics,44822,56526,SUP028,26
+P854,Charger Model 854,Accessories,3895,6285,SUP026,20
+P855,Router Model 855,Networking,12727,15160,SUP044,10
+P856,SSD Model 856,Storage,5312,7345,SUP026,12
+P857,Smartwatch Model 857,Electronics,24139,33052,SUP017,16
+P858,Microphone Model 858,Accessories,1231,1903,SUP017,9
+P859,Smartwatch Model 859,Electronics,9410,15474,SUP033,8
+P860,Scanner Model 860,Electronics,36301,54580,SUP033,19
+P861,Tablet Model 861,Electronics,2900,4267,SUP015,19
+P862,SSD Model 862,Storage,2357,2875,SUP011,20
+P863,Power Bank Model 863,Accessories,1739,2745,SUP044,17
+P864,Wireless Mouse Model 864,Accessories,449,744,SUP022,24
+P865,Smartphone Model 865,Electronics,7479,10998,SUP021,5
+P866,Scanner Model 866,Electronics,13205,18880,SUP010,15
+P867,Smartwatch Model 867,Electronics,15222,17754,SUP005,26
+P868,External Hard Disk Model 868,Storage,9020,14811,SUP044,24
+P869,Smartphone Model 869,Electronics,9269,12875,SUP014,19
+P870,Headphones Model 870,Accessories,918,1296,SUP044,22
+P871,Laptop Model 871,Electronics,8222,12781,SUP001,17
+P872,USB Hub Model 872,Accessories,4939,6724,SUP047,5
+P873,Microphone Model 873,Accessories,3837,4464,SUP045,23
+P874,Speaker Model 874,Electronics,31510,36230,SUP048,6
+P875,External Hard Disk Model 875,Storage,2664,4189,SUP007,11
+P876,Projector Model 876,Electronics,54000,66299,SUP022,6
+P877,Laptop Stand Model 877,Accessories,6282,7672,SUP009,20
+P878,Access Point Model 878,Networking,9156,14844,SUP012,20
+P879,External Hard Disk Model 879,Storage,8031,9551,SUP027,14
+P880,Wireless Mouse Model 880,Accessories,3148,3840,SUP037,27
+P881,Mouse Pad Model 881,Accessories,4649,5399,SUP025,30
+P882,Printer Model 882,Electronics,21124,25464,SUP039,24
+P883,Tablet Model 883,Electronics,40242,65846,SUP016,22
+P884,USB Drive Model 884,Storage,990,1347,SUP003,18
+P885,Laptop Model 885,Electronics,23070,29399,SUP002,16
+P886,SSD Model 886,Storage,4620,5512,SUP047,11
+P887,Keyboard Model 887,Accessories,3569,4816,SUP043,12
+P888,SSD Model 888,Storage,11104,12882,SUP027,21
+P889,Monitor Model 889,Electronics,13356,15617,SUP044,19
+P890,Webcam Model 890,Accessories,207,289,SUP016,12
+P891,Desk Organizer Model 891,Office Supplies,1455,2231,SUP050,19
+P892,Microphone Model 892,Accessories,5419,6200,SUP026,18
+P893,Webcam Model 893,Accessories,5067,6718,SUP010,30
+P894,Notebook Model 894,Office Supplies,1495,2349,SUP011,29
+P895,Access Point Model 895,Networking,6552,9011,SUP001,24
+P896,Charger Model 896,Accessories,336,512,SUP027,6
+P897,Mouse Pad Model 897,Accessories,1645,2347,SUP014,24
+P898,Ethernet Cable Model 898,Networking,6081,7127,SUP036,20
+P899,USB Drive Model 899,Storage,256,387,SUP014,6
+P900,Headphones Model 900,Accessories,4825,5834,SUP036,29
+P901,Charger Model 901,Accessories,3576,5859,SUP050,22
+P902,Camera Model 902,Electronics,30136,42128,SUP012,28
+P903,Smartwatch Model 903,Electronics,39025,46284,SUP037,9
+P904,Monitor Model 904,Electronics,25630,42694,SUP046,28
+P905,Laptop Model 905,Electronics,38426,57033,SUP043,22
+P906,Mouse Pad Model 906,Accessories,3584,5890,SUP004,7
+P907,Mouse Pad Model 907,Accessories,2815,3728,SUP003,9
+P908,Charger Model 908,Accessories,2139,2805,SUP050,21
+P909,Wi-Fi Adapter Model 909,Networking,5547,8544,SUP008,11
+P910,Scanner Model 910,Electronics,29689,35679,SUP043,5
+P911,Speaker Model 911,Electronics,20148,25324,SUP031,12
+P912,Smartphone Model 912,Electronics,57142,70024,SUP026,7
+P913,Notebook Model 913,Office Supplies,1187,1790,SUP028,11
+P914,Monitor Model 914,Electronics,26994,35455,SUP009,30
+P915,Projector Model 915,Electronics,33928,49416,SUP046,16
+P916,File Folder Model 916,Office Supplies,643,767,SUP005,17
+P917,Laptop Stand Model 917,Accessories,4004,4672,SUP036,17
+P918,Monitor Model 918,Electronics,24881,28731,SUP045,23
+P919,Speaker Model 919,Electronics,4542,6585,SUP032,28
+P920,Tablet Model 920,Electronics,25336,32750,SUP015,12
+P921,Ethernet Cable Model 921,Networking,7166,9509,SUP049,19
+P922,Charger Model 922,Accessories,793,930,SUP036,27
+P923,External Hard Disk Model 923,Storage,6429,10429,SUP013,7
+P924,Speaker Model 924,Electronics,50740,79206,SUP032,19
+P925,Tablet Model 925,Electronics,31501,49786,SUP041,15
+P926,SSD Model 926,Storage,6642,8609,SUP022,16
+P927,Headphones Model 927,Accessories,3073,4065,SUP041,19
+P928,Speaker Model 928,Electronics,36802,45235,SUP031,26
+P929,Desk Organizer Model 929,Office Supplies,575,712,SUP031,8
+P930,Memory Card Model 930,Storage,8674,10243,SUP046,23
+P931,Projector Model 931,Electronics,53535,78621,SUP039,18
+P932,Speaker Model 932,Electronics,43811,59995,SUP044,8
+P933,Monitor Model 933,Electronics,20135,27663,SUP035,7
+P934,Router Model 934,Networking,1748,2272,SUP011,24
+P935,Portable SSD Model 935,Storage,9316,10703,SUP012,15
+P936,File Folder Model 936,Office Supplies,1656,2419,SUP020,12
+P937,Scanner Model 937,Electronics,48113,73228,SUP022,11
+P938,Smartwatch Model 938,Electronics,12198,14250,SUP014,11
+P939,Smartwatch Model 939,Electronics,54883,64921,SUP018,11
+P940,External Hard Disk Model 940,Storage,10284,14167,SUP023,24
+P941,Ethernet Cable Model 941,Networking,11565,14209,SUP014,18
+P942,USB Hub Model 942,Accessories,911,1223,SUP042,10
+P943,Memory Card Model 943,Storage,2627,4195,SUP032,20
+P944,Portable SSD Model 944,Storage,8265,10487,SUP018,11
+P945,Smartwatch Model 945,Electronics,33191,49253,SUP002,29
+P946,Laptop Model 946,Electronics,33237,43174,SUP032,23
+P947,SSD Model 947,Storage,2393,3066,SUP041,29
+P948,File Folder Model 948,Office Supplies,914,1404,SUP047,7
+P949,Printer Paper Model 949,Office Supplies,1057,1504,SUP008,9
+P950,Smartphone Model 950,Electronics,32507,50166,SUP035,15
+P951,Printer Paper Model 951,Office Supplies,973,1349,SUP048,6
+P952,SSD Model 952,Storage,8683,13908,SUP011,19
+P953,Scanner Model 953,Electronics,6082,7736,SUP035,11
+P954,Headphones Model 954,Accessories,5706,7246,SUP014,26
+P955,Keyboard Model 955,Accessories,3744,5419,SUP001,30
+P956,Memory Card Model 956,Storage,552,767,SUP043,29
+P957,Speaker Model 957,Electronics,32759,50692,SUP039,20
+P958,Smartwatch Model 958,Electronics,18962,26635,SUP047,12
+P959,Power Bank Model 959,Accessories,135,219,SUP001,19
+P960,Power Bank Model 960,Accessories,4449,7068,SUP016,17
+P961,Portable SSD Model 961,Storage,7260,8928,SUP030,17
+P962,USB Hub Model 962,Accessories,376,506,SUP045,14
+P963,Power Bank Model 963,Accessories,2217,3337,SUP014,8
+P964,Notebook Model 964,Office Supplies,146,185,SUP047,29
+P965,Microphone Model 965,Accessories,5500,6645,SUP032,26
+P966,Printer Model 966,Electronics,27475,44531,SUP041,26
+P967,Monitor Model 967,Electronics,34315,46237,SUP022,17
+P968,Notebook Model 968,Office Supplies,39,54,SUP015,21
+P969,Pen Set Model 969,Office Supplies,1559,2145,SUP018,13
+P970,Wi-Fi Adapter Model 970,Networking,15093,17572,SUP015,15
+P971,Access Point Model 971,Networking,1829,2217,SUP017,16
+P972,Webcam Model 972,Accessories,4372,5250,SUP039,12
+P973,Printer Model 973,Electronics,35811,42741,SUP031,27
+P974,Access Point Model 974,Networking,3189,4711,SUP009,12
+P975,Charger Model 975,Accessories,4355,5733,SUP038,13
+P976,Wireless Mouse Model 976,Accessories,165,272,SUP036,9
+P977,Tablet Model 977,Electronics,43588,66009,SUP034,16
+P978,Network Switch Model 978,Networking,7064,10400,SUP012,14
+P979,Microphone Model 979,Accessories,893,1191,SUP008,14
+P980,Smartphone Model 980,Electronics,4356,6371,SUP044,29
+P981,Smartwatch Model 981,Electronics,5608,8448,SUP050,24
+P982,Webcam Model 982,Accessories,1334,2044,SUP027,6
+P983,Laptop Model 983,Electronics,59364,75153,SUP044,22
+P984,Router Model 984,Networking,6408,8457,SUP031,21
+P985,Camera Model 985,Electronics,30530,40454,SUP019,22
+P986,File Folder Model 986,Office Supplies,653,1017,SUP006,22
+P987,Network Switch Model 987,Networking,10376,13533,SUP040,14
+P988,External Hard Disk Model 988,Storage,6255,8970,SUP033,22
+P989,Wireless Mouse Model 989,Accessories,1890,2769,SUP041,23
+P990,Access Point Model 990,Networking,4260,5540,SUP003,28
+P991,Access Point Model 991,Networking,7582,8851,SUP008,16
+P992,Speaker Model 992,Electronics,37243,58116,SUP011,20
+P993,Microphone Model 993,Accessories,4958,7891,SUP001,29
+P994,Smartwatch Model 994,Electronics,6087,7503,SUP041,10
+P995,Portable SSD Model 995,Storage,6289,7369,SUP002,20
+P996,Memory Card Model 996,Storage,7676,12215,SUP050,22
+P997,Access Point Model 997,Networking,8314,13793,SUP034,8
+P998,Tablet Model 998,Electronics,24838,29863,SUP034,16
+P999,USB Hub Model 999,Accessories,2670,3742,SUP047,22
+P1000,Memory Card Model 1000,Storage,9080,13073,SUP001,25
