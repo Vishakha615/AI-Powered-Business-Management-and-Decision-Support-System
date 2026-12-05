@@ -1,4 +1,4 @@
-"""Manager login page (frontend only)."""
+"""Manager login page (database-backed)."""
 
 from components import render_login_page
 

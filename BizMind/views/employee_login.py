@@ -1,4 +1,4 @@
-"""Employee login page (frontend only)."""
+"""Employee login page (database-backed)."""
 
 from components import render_login_page
 
@@ -10,4 +10,5 @@ def render() -> None:
         icon="briefcase",
         heading="Welcome Back, Employee!",
         subtitle="Login to access your daily business workspace.",
+        register_label="Create Employee Account",
     )

@@ -5,7 +5,9 @@ Run with:  py -m streamlit run app.py
 
 import streamlit as st
 
+import auth
 import components as ui
+import database as db
 
 # set_page_config must be the first Streamlit command.
 st.set_page_config(
@@ -15,7 +17,15 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-from views import admin_login, employee_login, manager_login, supplier_login  # noqa: E402
+from views import (  # noqa: E402
+    admin_login,
+    dashboard,
+    employee_login,
+    employee_register,
+    manager_login,
+    supplier_login,
+    supplier_register,
+)
 
 ROLES = [
     {
@@ -59,6 +69,12 @@ LOGIN_VIEWS = {
     "admin": admin_login.render,
     "employee": employee_login.render,
     "supplier": supplier_login.render,
+}
+
+
+REGISTER_VIEWS = {
+    "register-employee": employee_register.render,
+    "register-supplier": supplier_register.render,
 }
 
 
@@ -152,11 +168,32 @@ def main() -> None:
     ui.init_state()
     ui.load_css()
 
+    # A signed-in user always lands on their own dashboard (role read from the database).
+    if st.session_state.get("auth"):
+        try:
+            user = auth.current_user()
+        except db.DatabaseError as exc:
+            ui.render_db_error(str(exc))
+            return
+        if user:
+            dashboard.render(user)
+            return
+
     page = st.session_state.page
+    if page not in LOGIN_VIEWS and page not in REGISTER_VIEWS:
+        render_welcome()  # the homepage never needs the database
+        return
+
+    try:
+        db.init_db()  # connects and creates the tables if they do not exist yet
+    except db.DatabaseError as exc:
+        ui.render_db_error(str(exc))
+        return
+
     if page in LOGIN_VIEWS:
         LOGIN_VIEWS[page]()
     else:
-        render_welcome()
+        REGISTER_VIEWS[page]()
 
 
 main()

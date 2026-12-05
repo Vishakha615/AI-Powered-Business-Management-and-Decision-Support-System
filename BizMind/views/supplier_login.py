@@ -1,4 +1,4 @@
-"""Supplier login page (frontend only)."""
+"""Supplier login page (database-backed)."""
 
 from components import render_login_page
 
@@ -10,4 +10,5 @@ def render() -> None:
         icon="truck",
         heading="Welcome Back, Supplier!",
         subtitle="Login to manage your orders and deliveries.",
+        register_label="Create Supplier Account",
     )
