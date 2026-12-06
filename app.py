@@ -122,14 +122,7 @@ navigation = st.navigation(
 )
 
 
-pages = {
-    "Manager": [
-        st.Page("pages/manager.py", title="Manager Dashboard")
-    ]
-}
 
-pg = st.navigation(pages)
-pg.run()
 
 navigation.run()
 
