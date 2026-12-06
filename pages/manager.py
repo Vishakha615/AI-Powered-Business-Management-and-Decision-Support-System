@@ -217,6 +217,3 @@ st.divider()
 
 st.caption("© 2026 VentureMind. All Rights Reserved.")
 
-
-if st.sidebar.button("📊 Sales Prediction"):
-    st.switch_page("pages/sales_prediction.py")
