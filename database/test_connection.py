@@ -7,7 +7,7 @@ if connection:
 
     cursor.execute("SHOW TABLES")
 
-    print("\nVentureMind Database Tables:")
+    print("\nTables in VentureMind database:")
 
     for table in cursor.fetchall():
         print(table[0])
@@ -15,4 +15,4 @@ if connection:
     cursor.close()
     connection.close()
 
-    print("\nConnection closed successfully.")
+    print("\nConnection closed.")
