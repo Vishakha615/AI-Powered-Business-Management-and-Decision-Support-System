@@ -1,7 +1,10 @@
 
 import os
+import streamlit as st
 import mysql.connector
+from mysql.connector import Error
 from dotenv import load_dotenv
+import certifi
 
 load_dotenv()
 
