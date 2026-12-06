@@ -120,11 +120,5 @@ navigation = st.navigation(
     ],
     position="hidden"
 )
-
-
-
-
 navigation.run()
 
-if st.sidebar.button("📊 Sales Prediction"):
-    st.switch_page("pages/sales_prediction.py")
