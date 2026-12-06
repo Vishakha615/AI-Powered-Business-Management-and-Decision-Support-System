@@ -111,7 +111,7 @@ if menu == "Dashboard Overview":
 
 # Products Section
 elif menu == "Products":
-
+    
     st.header("📦 Product Management")
 
     data = get_table_data("products")
@@ -124,7 +124,7 @@ elif menu == "Products":
 
 # Sales Section
 elif menu == "Sales":
-
+    st.switch_page("pages/sales_prediction.py")
     st.header("💰 Sales Management")
 
     data = get_table_data("sales")
