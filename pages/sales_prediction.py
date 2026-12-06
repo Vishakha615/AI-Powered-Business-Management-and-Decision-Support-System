@@ -135,6 +135,22 @@ if st.button("🔮 Predict Sales", type="primary", use_container_width=True):
                 "BizMind Sales Machine Learning Model."
             )
 
+
+pages = {
+    "Manager": [
+        st.Page("pages/manager.py", title="Manager Dashboard"),
+
+        st.Page(
+            "pages/sales_prediction.py",
+            title="Sales Prediction",
+            icon="📊"
+        )
+    ]
+}
+
+pg = st.navigation(pages)
+pg.run()
+
         except Exception as error:
             st.error("Unable to generate sales prediction.")
             st.exception(error)
