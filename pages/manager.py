@@ -214,9 +214,5 @@ if st.sidebar.button("Logout", use_container_width=True):
 
 # Footer
 st.divider()
-
-if st.sidebar.button("📊 Sales Prediction"):
-    st.switch_page("pages/sales_prediction.py")
-
 st.caption("© 2026 VentureMind. All Rights Reserved.")
 
