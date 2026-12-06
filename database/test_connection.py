@@ -1,4 +1,4 @@
-from db_connection import get_connection
+from database.db_connection import get_connection
 
 connection = get_connection()
 
@@ -7,7 +7,7 @@ if connection:
 
     cursor.execute("SHOW TABLES")
 
-    print("\nTables in VentureMind database:")
+    print("\nVentureMind Database Tables:")
 
     for table in cursor.fetchall():
         print(table[0])
@@ -15,4 +15,4 @@ if connection:
     cursor.close()
     connection.close()
 
-    print("\nConnection closed.")
+    print("\nConnection closed successfully.")
