@@ -121,6 +121,16 @@ navigation = st.navigation(
     position="hidden"
 )
 
+
+pages = {
+    "Manager": [
+        st.Page("pages/manager.py", title="Manager Dashboard")
+    ]
+}
+
+pg = st.navigation(pages)
+pg.run()
+
 navigation.run()
 
 if st.sidebar.button("📊 Sales Prediction"):
