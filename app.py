@@ -120,5 +120,5 @@ navigation = st.navigation(
     ],
     position="hidden"
 )
-navigation.run()
 
+navigation.run()
