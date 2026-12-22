@@ -3,13 +3,23 @@ import streamlit as st
 import pandas as pd
 
 from utils.helpers import get_table_data
-from ml.sales_prediction import predict_sales
-from datetime import date
+from database.db_connection import get_connection
+
+from pages.sales import sales_page
+from pages.demand import demand_page
+from pages.expenses import expenses_page
+from pages.inventory import inventory_page
+from pages.products import products_page
+from pages.revenue import revenue_page
+
+# Employee and Supplier Management Pages
+from pages.manage_employees import manage_employees_page
+from pages.manage_suppliers import manage_suppliers_page
 
 
 # Page Configuration
 st.set_page_config(
-    page_title="BizMind - Manager Dashboard",
+    page_title="VentureMind - Manager Dashboard",
     page_icon="📊",
     layout="wide"
 )
@@ -26,12 +36,101 @@ if st.session_state.get("role", "").lower() != "manager":
     st.stop()
 
 
-# Manager Dashboard
-st.title("📊 BizMind - Manager Dashboard")
+# Fetch only approved Employee or Supplier records
+def get_approved_records(table_name):
 
-st.subheader(
-    "AI Business Management and Decision Support System"
-)
+    allowed_tables = {
+        "employees": "employee_id",
+        "suppliers": "supplier_id"
+    }
+
+    if table_name not in allowed_tables:
+        raise ValueError("Invalid table name")
+
+    connection = None
+    cursor = None
+
+    try:
+        connection = get_connection()
+
+        if connection is None:
+            return pd.DataFrame()
+
+        cursor = connection.cursor()
+
+        cursor.execute(f"""
+            SELECT profile.*
+            FROM `{table_name}` AS profile
+            INNER JOIN users AS account
+                ON profile.user_id = account.user_id
+            WHERE LOWER(account.account_status) = 'approved'
+        """)
+
+        records = cursor.fetchall()
+        columns = [column[0] for column in cursor.description]
+
+        return pd.DataFrame(records, columns=columns)
+
+    except Exception as error:
+        st.error(f"Unable to load {table_name} records.")
+        print(f"{table_name} database error:", error)
+        return pd.DataFrame()
+
+    finally:
+        if cursor:
+            cursor.close()
+
+        if connection and connection.is_connected():
+            connection.close()
+
+
+# Approve or reject Employee/Supplier account
+def update_registration_status(user_id, new_status):
+
+    connection = None
+    cursor = None
+
+    try:
+        connection = get_connection()
+
+        if connection is None:
+            return False, "Database connection failed."
+
+        cursor = connection.cursor()
+
+        cursor.execute("""
+            UPDATE users
+            SET account_status = %s
+            WHERE user_id = %s
+              AND account_status = 'Pending'
+              AND LOWER(role) IN ('employee', 'supplier')
+        """, (new_status, user_id))
+
+        if cursor.rowcount == 0:
+            connection.rollback()
+            return False, "This request is no longer pending."
+
+        connection.commit()
+        return True, f"Account {new_status.lower()} successfully."
+
+    except Exception as error:
+        if connection:
+            connection.rollback()
+
+        print("Approval update error:", error)
+        return False, "Unable to update account status."
+
+    finally:
+        if cursor:
+            cursor.close()
+
+        if connection and connection.is_connected():
+            connection.close()
+
+
+# Manager Dashboard
+st.title("📊 Manager Dashboard")
+st.subheader("VentureMind - Business Management and Decision Support System")
 
 st.write(
     f"Welcome, {st.session_state.get('username', 'Manager')}!"
@@ -47,13 +146,14 @@ menu = st.sidebar.radio(
     "Select Section",
     [
         "Dashboard Overview",
-        "Products",
         "Sales",
-        "Sales Prediction",
+        "Demand",
+        "Expenses",
         "Inventory",
+        "Products",
         "Employees",
         "Suppliers",
-        "Expenses",
+        "Pending Approvals",
         "Revenue"
     ]
 )
@@ -67,8 +167,8 @@ if menu == "Dashboard Overview":
     products = get_table_data("products")
     sales = get_table_data("sales")
     inventory = get_table_data("inventory")
-    employees = get_table_data("employees")
-    suppliers = get_table_data("suppliers")
+    employees = get_approved_records("employees")
+    suppliers = get_approved_records("suppliers")
     expenses = get_table_data("expenses")
     revenue = get_table_data("revenue")
 
@@ -84,14 +184,14 @@ if menu == "Dashboard Overview":
         st.metric("Inventory Records", len(inventory))
 
     with col4:
-        st.metric("Total Employees", len(employees))
+        st.metric("Approved Employees", len(employees))
 
     st.divider()
 
     col5, col6, col7 = st.columns(3)
 
     with col5:
-        st.metric("Total Suppliers", len(suppliers))
+        st.metric("Approved Suppliers", len(suppliers))
 
     with col6:
         st.metric("Expense Records", len(expenses))
@@ -104,221 +204,151 @@ if menu == "Dashboard Overview":
     st.subheader("Recent Sales Records")
 
     if not sales.empty:
-        st.dataframe(
-            sales.tail(10),
-            use_container_width=True
-        )
+        st.dataframe(sales.tail(10), use_container_width=True)
     else:
         st.info("No sales records found.")
 
 
-# Products Section
-elif menu == "Products":
-
-    st.header("📦 Product Management")
-
-    data = get_table_data("products")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No product records found.")
-
-
 # Sales Section
 elif menu == "Sales":
-
-    st.header("💰 Sales Management")
-
-    data = get_table_data("sales")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No sales records found.")
+    sales_page()
 
 
-# Sales Prediction Section
-elif menu == "Sales Prediction":
-
-    st.header("🔮 AI Sales Prediction")
-
-    st.write(
-        "Enter product details to estimate the sales amount "
-        "using the trained BizMind Machine Learning Model."
-    )
-
-    st.divider()
-
-    col1, col2 = st.columns(2)
-
-    with col1:
-
-        product_id = st.text_input(
-            "Product ID",
-            placeholder="Example: P001"
-        )
-
-        category = st.selectbox(
-            "Product Category",
-            [
-                "Electronics",
-                "Clothing",
-                "Food",
-                "Furniture",
-                "Accessories"
-            ]
-        )
-
-        prediction_date = st.date_input(
-            "Prediction Date",
-            value=date.today()
-        )
-
-    with col2:
-
-        quantity = st.number_input(
-            "Quantity",
-            min_value=1,
-            value=5,
-            step=1
-        )
-
-        unit_price = st.number_input(
-            "Unit Price (₹)",
-            min_value=0.01,
-            value=1000.0,
-            step=100.0
-        )
-
-        estimated_total = quantity * unit_price
-
-        st.metric(
-            "Calculated Sales Amount",
-            f"₹ {estimated_total:,.2f}"
-        )
-
-    st.divider()
-
-    if st.button(
-        "🔮 Predict Sales",
-        type="primary",
-        use_container_width=True
-    ):
-
-        if not product_id.strip():
-
-            st.warning("Please enter a Product ID.")
-
-        else:
-
-            try:
-
-                with st.spinner("Generating prediction..."):
-
-                    predicted_sales = predict_sales(
-                        product_id=product_id.strip(),
-                        category=category,
-                        date=prediction_date,
-                        quantity=quantity,
-                        unit_price=unit_price
-                    )
-
-                st.success("Sales prediction completed!")
-
-                st.subheader("📊 Prediction Result")
-
-                result_col1, result_col2 = st.columns(2)
-
-                with result_col1:
-
-                    st.metric(
-                        "Predicted Sales Amount",
-                        f"₹ {predicted_sales:,.2f}"
-                    )
-
-                with result_col2:
-
-                    st.metric(
-                        "Calculated Sales Amount",
-                        f"₹ {estimated_total:,.2f}"
-                    )
-
-                st.info(
-                    "Prediction generated using the trained "
-                    "BizMind Sales ML Model."
-                )
-
-            except Exception as error:
-
-                st.error("Unable to generate sales prediction.")
-
-                st.exception(error)
-
-
-# Inventory Section
-elif menu == "Inventory":
-
-    st.header("📋 Inventory Management")
-
-    data = get_table_data("inventory")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No inventory records found.")
-
-
-# Employees Section
-elif menu == "Employees":
-
-    st.header("👥 Employee Management")
-
-    data = get_table_data("employees")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No employee records found.")
-
-
-# Suppliers Section
-elif menu == "Suppliers":
-
-    st.header("🚚 Supplier Management")
-
-    data = get_table_data("suppliers")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No supplier records found.")
+# Demand Section
+elif menu == "Demand":
+    demand_page()
 
 
 # Expenses Section
 elif menu == "Expenses":
+    expenses_page()
 
-    st.header("💸 Expense Management")
 
-    data = get_table_data("expenses")
+# Inventory Section
+elif menu == "Inventory":
+    inventory_page()
 
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
+
+# Products Section
+elif menu == "Products":
+    products_page()
+
+
+# Employee Management Section
+elif menu == "Employees":
+    manage_employees_page()
+
+
+# Supplier Management Section
+elif menu == "Suppliers":
+    manage_suppliers_page()
+
+
+# Pending Employee and Supplier Approvals
+elif menu == "Pending Approvals":
+
+    st.header("Employee and Supplier Approval Requests")
+
+    connection = None
+    cursor = None
+    pending_users = []
+
+    try:
+        connection = get_connection()
+
+        if connection is None:
+            st.error("Database connection failed.")
+
+        else:
+            cursor = connection.cursor()
+
+            cursor.execute("""
+                SELECT user_id, username, email, role, account_status
+                FROM users
+                WHERE account_status = 'Pending'
+                  AND LOWER(role) IN ('employee', 'supplier')
+                ORDER BY created_at DESC
+            """)
+
+            pending_users = cursor.fetchall()
+
+    except Exception as error:
+        st.error("Unable to load pending approval requests.")
+        print("Pending approval error:", error)
+
+    finally:
+        if cursor:
+            cursor.close()
+
+        if connection and connection.is_connected():
+            connection.close()
+
+    st.metric("Pending Requests", len(pending_users))
+
+    if not pending_users:
+        st.success("There are no pending Employee or Supplier requests.")
+
     else:
-        st.warning("No expense records found.")
+        for user in pending_users:
+
+            user_id = user[0]
+            username = user[1]
+            email = user[2]
+            role = user[3]
+            status = user[4]
+
+            with st.container(border=True):
+
+                st.write(f"**Username:** {username}")
+                st.write(f"**Email:** {email}")
+                st.write(f"**Role:** {role.title()}")
+                st.write(f"**Status:** {status}")
+
+                col1, col2 = st.columns(2)
+
+                with col1:
+                    if st.button(
+                        "Approve",
+                        key=f"manager_approve_{user_id}",
+                        type="primary",
+                        use_container_width=True
+                    ):
+
+                        success, message = update_registration_status(
+                            user_id,
+                            "Approved"
+                        )
+
+                        if success:
+                            st.success(message)
+                        else:
+                            st.error(message)
+
+                        st.rerun()
+
+                with col2:
+                    if st.button(
+                        "Reject",
+                        key=f"manager_reject_{user_id}",
+                        use_container_width=True
+                    ):
+
+                        success, message = update_registration_status(
+                            user_id,
+                            "Rejected"
+                        )
+
+                        if success:
+                            st.warning(message)
+                        else:
+                            st.error(message)
+
+                        st.rerun()
 
 
 # Revenue Section
 elif menu == "Revenue":
-
-    st.header("📈 Revenue Management")
-
-    data = get_table_data("revenue")
-
-    if not data.empty:
-        st.dataframe(data, use_container_width=True)
-    else:
-        st.warning("No revenue records found.")
+    revenue_page()
 
 
 # Logout
@@ -335,4 +365,4 @@ if st.sidebar.button("Logout", use_container_width=True):
 
 # Footer
 st.divider()
-st.caption("© 2026 BizMind. All Rights Reserved.")
+st.caption("© 2026 VentureMind. All Rights Reserved.")

@@ -1,5 +1,4 @@
 
-
 import streamlit as st
 import mysql.connector
 import hashlib
@@ -16,7 +15,6 @@ load_dotenv(PROJECT_ROOT / ".env", override=True)
 
 # Import database connection after loading .env
 from database.db_connection import get_connection
-
 
 
 st.set_page_config(
@@ -61,9 +59,11 @@ role = st.selectbox(
 with st.form("registration_form"):
 
     if role == "Supplier":
+        supplier_id = st.text_input("Supplier ID")
         full_name = st.text_input("Supplier / Company Name")
         contact_person = st.text_input("Contact Person")
     else:
+        supplier_id = ""
         full_name = st.text_input("Full Name")
         contact_person = ""
 
@@ -111,7 +111,7 @@ with st.form("registration_form"):
 
 if register_button:
 
-    if not full_name or not email or not username or not phone:
+    if not full_name.strip() or not email.strip() or not username.strip() or not phone.strip():
         st.error("Please fill in all required fields.")
 
     elif role == "Admin" and username.strip() != "venture_admin":
@@ -126,18 +126,18 @@ if register_button:
     ):
         st.error("Incorrect Admin setup code.")
 
-    elif role == "Manager" and not department:
+    elif role == "Manager" and not department.strip():
         st.error("Please enter your Department.")
 
     elif role == "Employee" and (
-        not employee_id or not department
+        not employee_id.strip() or not department.strip()
     ):
         st.error("Please enter your Employee ID and Department.")
 
     elif role == "Supplier" and (
-        not contact_person or not address
+        not supplier_id.strip() or not contact_person.strip() or not address.strip()
     ):
-        st.error("Please enter the Contact Person and Address.")
+        st.error("Please enter Supplier ID, Contact Person and Address.")
 
     elif not password or not confirm_password:
         st.error("Please enter and confirm your password.")
@@ -166,7 +166,6 @@ if register_button:
 
                 if role == "Admin":
 
-                    # Check whether an Admin already exists
                     cursor.execute("""
                         SELECT COUNT(*)
                         FROM users
@@ -176,6 +175,7 @@ if register_button:
                     admin_count = cursor.fetchone()[0]
 
                     if admin_count > 0:
+
                         st.error(
                             "An Admin account already exists. "
                             "Initial Admin registration is closed."
@@ -213,6 +213,7 @@ if register_button:
 
                     password_hash = hash_password(password)
 
+                    # Create the user account
                     cursor.execute("""
                         INSERT INTO users
                         (username, email, password_hash, role)
@@ -224,13 +225,56 @@ if register_button:
                         role.lower()
                     ))
 
+                    # Get automatically generated user ID
+                    user_id = cursor.lastrowid
+
+                    # Save Employee Details
+                    if role == "Employee":
+
+                        cursor.execute("""
+                            INSERT INTO employees
+                            (employee_id, employee_name, email, phone,
+                             department, user_id)
+                            VALUES (%s, %s, %s, %s, %s, %s)
+                        """, (
+                            employee_id.strip(),
+                            full_name.strip(),
+                            email.strip().lower(),
+                            phone.strip(),
+                            department.strip(),
+                            user_id
+                        ))
+
+                    # Save Supplier Details
+                    elif role == "Supplier":
+
+                        cursor.execute("""
+                            INSERT INTO suppliers
+                            (supplier_id, supplier_name, contact_person,
+                             phone, email, address, user_id)
+                            VALUES (%s, %s, %s, %s, %s, %s, %s)
+                        """, (
+                            supplier_id.strip(),
+                            full_name.strip(),
+                            contact_person.strip(),
+                            phone.strip(),
+                            email.strip().lower(),
+                            address.strip(),
+                            user_id
+                        ))
+
                     connection.commit()
 
                     st.success("Registration completed successfully!")
 
-                    st.info(
-                        "Your account is Pending Admin approval."
-                    )
+                    if role in ["Employee", "Supplier"]:
+                        st.info(
+                            "Your account is Pending Manager approval."
+                        )
+                    else:
+                        st.info(
+                            "Your account is Pending Admin approval."
+                        )
 
         except mysql.connector.IntegrityError:
 
@@ -238,7 +282,8 @@ if register_button:
                 connection.rollback()
 
             st.error(
-                "This username or email is already registered."
+                "Registration failed. The username, email, "
+                "Employee ID or Supplier ID may already exist."
             )
 
         except mysql.connector.Error as error:

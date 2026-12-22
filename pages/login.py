@@ -7,178 +7,17 @@ import hmac
 from database.db_connection import get_connection
 
 
-# --------------------------------------------------
-# PAGE CONFIGURATION
-# --------------------------------------------------
-
 st.set_page_config(
-    page_title="BizMind | Login",
-    page_icon="💠",
+    page_title="VentureMind - Login",
+    page_icon="📈",
     layout="centered"
 )
 
 
-# --------------------------------------------------
-# CUSTOM CSS
-# --------------------------------------------------
-
-st.markdown("""
-<style>
-
-/* Main background */
-.stApp {
-    background: linear-gradient(
-        135deg,
-        #EAF3FF 0%,
-        #F5F8FF 45%,
-        #E5EEFF 100%
-    );
-}
-
-/* Main content width */
-.block-container {
-    max-width: 650px;
-    padding-top: 3rem;
-    padding-bottom: 2rem;
-}
-
-/* Hide default Streamlit header */
-header[data-testid="stHeader"] {
-    background: transparent;
-}
-
-/* Main branding */
-.brand-title {
-    color: #163B72;
-    font-size: 42px;
-    font-weight: 800;
-    text-align: center;
-    letter-spacing: 1px;
-    margin-bottom: 2px;
-}
-
-.brand-subtitle {
-    color: #64748B;
-    text-align: center;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-/* Login heading */
-.login-heading {
-    color: #163B72;
-    font-size: 28px;
-    font-weight: 750;
-    margin-bottom: 4px;
-}
-
-.login-description {
-    color: #64748B;
-    font-size: 14px;
-}
-
-/* Form card */
-div[data-testid="stForm"] {
-    background: #FFFFFF;
-    border: 1px solid #D8E6FA;
-    border-radius: 18px;
-    padding: 28px;
-    box-shadow: 0 10px 35px rgba(37, 99, 235, 0.09);
-}
-
-/* Input labels */
-label {
-    color: #243B5A !important;
-    font-weight: 600 !important;
-}
-
-/* Input fields */
-div[data-baseweb="input"] {
-    background-color: #F8FAFF;
-    border: 1px solid #D5E3F5;
-    border-radius: 9px;
-}
-
-div[data-baseweb="input"]:focus-within {
-    border: 1px solid #2563EB;
-    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
-}
-
-/* Select box */
-div[data-baseweb="select"] > div {
-    background-color: #F8FAFF;
-    border: 1px solid #D5E3F5;
-    border-radius: 9px;
-}
-
-/* Buttons */
-.stButton > button,
-.stFormSubmitButton > button {
-    background: #2563EB;
-    color: white;
-    border: none;
-    border-radius: 9px;
-    font-weight: 650;
-    padding: 10px;
-    transition: 0.2s ease;
-}
-
-.stButton > button:hover,
-.stFormSubmitButton > button:hover {
-    background: #163B72;
-    color: white;
-    border: none;
-}
-
-/* Divider */
-hr {
-    border-color: #DCE8F8;
-}
-
-/* Footer */
-.footer-text {
-    text-align: center;
-    color: #8493A8;
-    font-size: 12px;
-    padding-top: 10px;
-}
-
-/* Small branding badge */
-.brand-icon {
-    background: #DBEAFE;
-    color: #1D4ED8;
-    border-radius: 15px;
-    padding: 12px;
-    font-size: 30px;
-    display: inline-block;
-}
-
-</style>
-""", unsafe_allow_html=True)
-
-
-# --------------------------------------------------
-# SESSION STATE INITIALIZATION
-# --------------------------------------------------
-
-if "logged_in" not in st.session_state:
-    st.session_state["logged_in"] = False
-
-if "username" not in st.session_state:
-    st.session_state["username"] = None
-
-if "role" not in st.session_state:
-    st.session_state["role"] = None
-
-
-# --------------------------------------------------
-# PASSWORD VERIFICATION
-# --------------------------------------------------
-
+# Password Verification
 def verify_password(password, stored_hash):
 
     try:
-
         algorithm, salt, original_hash = stored_hash.split("$")
 
         if algorithm != "pbkdf2_sha256":
@@ -196,277 +35,197 @@ def verify_password(password, stored_hash):
             original_hash
         )
 
-    except (ValueError, AttributeError, TypeError):
+    except (ValueError, AttributeError):
         return False
 
 
-# --------------------------------------------------
-# DASHBOARD NAVIGATION
-# --------------------------------------------------
+# Project Branding
+st.title("📈 VentureMind")
 
-def navigate_to_dashboard(role):
+st.subheader(
+    "AI-Based Business Management and Decision Support System"
+)
 
-    dashboard_pages = {
-        "admin": "pages/admin.py",
-        "manager": "pages/manager.py",
-        "employee": "pages/employee.py",
-        "supplier": "pages/supplier.py"
-    }
+st.divider()
 
-    page = dashboard_pages.get(role.strip().lower())
 
-    if page:
-        st.switch_page(page)
+# Login Section
+st.header("Login")
+
+st.write("**Welcome back! Please enter your login details.**")
+
+
+# Login Form
+with st.form("login_form"):
+
+    username = st.text_input(
+        "Email or Username",
+        placeholder="Enter your email or username"
+    )
+
+    password = st.text_input(
+        "Password",
+        type="password",
+        placeholder="Enter your password"
+    )
+
+    role = st.selectbox(
+        "Select Your Role",
+        ["Admin", "Manager", "Employee", "Supplier"]
+    )
+
+    login_button = st.form_submit_button(
+        "Login",
+        type="primary",
+        use_container_width=True
+    )
+
+
+# Login Processing
+if login_button:
+
+    if not username or not password:
+
+        st.error("Please enter both username and password.")
 
     else:
-        st.error("Invalid user role. Please contact Admin.")
 
+        connection = None
+        cursor = None
 
-# --------------------------------------------------
-# BRANDING
-# --------------------------------------------------
+        try:
 
-st.markdown("""
-<div style="text-align:center; margin-bottom:25px;">
+            connection = get_connection()
 
-    <div class="brand-icon">💠</div>
+            if connection is None:
 
-    <div class="brand-title">
-        BizMind
-    </div>
+                st.error("Could not connect to the database.")
 
-    <div class="brand-subtitle">
-        AI Business Management and<br>
-        Decision Support System
-    </div>
+            else:
 
-</div>
-""", unsafe_allow_html=True)
+                cursor = connection.cursor()
 
+                query = """
+                    SELECT username, password_hash, role, account_status
+                    FROM users
+                    WHERE username = %s OR email = %s
+                """
 
-# --------------------------------------------------
-# LOGIN CARD
-# --------------------------------------------------
+                cursor.execute(
+                    query,
+                    (username.strip(), username.strip().lower())
+                )
 
-with st.container(border=True):
+                user = cursor.fetchone()
 
-    st.markdown(
-        '<div class="login-heading">Welcome Back 👋</div>',
-        unsafe_allow_html=True
-    )
+                if user is None:
 
-    st.markdown(
-        '<div class="login-description">'
-        'Sign in to access your BizMind workspace.'
-        '</div>',
-        unsafe_allow_html=True
-    )
-
-    st.write("")
-
-    # LOGIN FORM
-
-    with st.form("login_form"):
-
-        username = st.text_input(
-            "Email or Username",
-            placeholder="Enter your email or username"
-        )
-
-        password = st.text_input(
-            "Password",
-            type="password",
-            placeholder="Enter your password"
-        )
-
-        role = st.selectbox(
-            "Login As",
-            [
-                "Admin",
-                "Manager",
-                "Employee",
-                "Supplier"
-            ]
-        )
-
-        st.write("")
-
-        login_button = st.form_submit_button(
-            "Sign In  →",
-            type="primary",
-            use_container_width=True
-        )
-
-
-    # --------------------------------------------------
-    # LOGIN PROCESSING
-    # --------------------------------------------------
-
-    if login_button:
-
-        username = username.strip()
-
-        if not username or not password:
-
-            st.error(
-                "Please enter both username and password."
-            )
-
-        else:
-
-            connection = None
-            cursor = None
-
-            try:
-
-                connection = get_connection()
-
-                if connection is None or not connection.is_connected():
-
-                    st.error("Could not connect to the database.")
+                    st.error("Invalid username or password.")
 
                 else:
 
-                    cursor = connection.cursor()
+                    db_username = user[0]
+                    stored_hash = user[1]
+                    db_role = user[2]
+                    account_status = user[3]
 
-                    query = """
-                        SELECT
-                            username,
-                            password_hash,
-                            role,
-                            account_status
-                        FROM users
-                        WHERE username = %s OR email = %s
-                        LIMIT 1
-                    """
+                    if db_role.lower() != role.lower():
 
-                    cursor.execute(
-                        query,
-                        (username, username.lower())
-                    )
+                        st.error(
+                            "The selected role does not match your account."
+                        )
 
-                    user = cursor.fetchone()
-
-                    if user is None:
+                    elif not verify_password(password, stored_hash):
 
                         st.error("Invalid username or password.")
 
+                    elif (account_status or "").lower() != "approved":
+
+                        st.warning("Your account is pending approval. Please wait for the authorized approver.")
+
                     else:
 
-                        db_username = user[0]
-                        stored_hash = user[1]
-                        db_role = user[2]
-                        account_status = user[3]
+                        st.session_state["logged_in"] = True
+                        st.session_state["username"] = db_username
+                        st.session_state["role"] = db_role
 
-                        if not verify_password(
-                            password,
-                            stored_hash
-                        ):
+                        st.success("Login successful!")
 
-                            st.error(
-                                "Invalid username or password."
-                            )
+                        # Role-Based Dashboard Navigation
+                        if db_role.lower() == "admin":
 
-                        elif not db_role:
+                            st.switch_page("pages/admin.py")
 
-                            st.error(
-                                "Invalid role stored in database."
-                            )
+                        elif db_role.lower() == "manager":
 
-                        elif str(db_role).strip().lower() != role.lower():
+                             st.switch_page("pages/manager.py")
 
-                            st.error(
-                                "The selected role does not match your account."
-                            )
+                        elif db_role.lower() == "employee":
 
-                        elif (
-                            not account_status
-                            or str(account_status).strip().lower()
-                            != "approved"
-                        ):
+                             st.switch_page("pages/employee.py")
 
-                            st.warning(
-                                "Your account is pending Admin approval."
-                            )
+                        elif db_role.lower() == "supplier":
 
-                        else:
+                             st.switch_page("pages/supplier"
+                             ".py")
+                        
+        except mysql.connector.Error as error:
 
-                            st.session_state["logged_in"] = True
-                            st.session_state["username"] = db_username
-                            st.session_state["role"] = db_role
+            st.error("Database connection or login error.")
+            print("Login database error:", error)
 
-                            st.success("Login successful!")
+        except Exception as error:
 
-                            navigate_to_dashboard(db_role)
+            st.error("Something went wrong during login.")
+            print("Login error:", error)
 
-            except mysql.connector.Error as error:
+        finally:
 
-                st.error("Database connection or query error.")
-                st.exception(error)
+            if cursor:
+                cursor.close()
 
-            except Exception as error:
-
-                st.error("Something went wrong during login.")
-                st.exception(error)
-
-            finally:
-
-                if cursor is not None:
-                    cursor.close()
-
-                if connection is not None:
-                    connection.close()
+            if connection and connection.is_connected():
+                connection.close()
 
 
-# --------------------------------------------------
-# FORGOT PASSWORD
-# --------------------------------------------------
+# Display Logged-In User
+if st.session_state.get("logged_in", False):
 
-st.markdown(
-    '<div style="text-align:center; color:#64748B;'
-    'font-size:14px; margin-top:12px;">'
-    'Forgot your password?'
-    '</div>',
-    unsafe_allow_html=True
-)
+    st.divider()
 
-if st.button(
-    "Reset Password",
-    use_container_width=True
-):
-
-    st.info(
-        "Password recovery functionality will be added later."
+    st.write(
+        "**Currently logged in as:**",
+        st.session_state["username"]
     )
 
+    if st.button("Logout"):
 
-# --------------------------------------------------
-# REGISTRATION
-# --------------------------------------------------
+        st.session_state["logged_in"] = False
+        st.session_state.pop("username", None)
+        st.session_state.pop("role", None)
 
-st.markdown(
-    '<div style="text-align:center; color:#64748B;'
-    'font-size:14px; margin-top:15px;">'
-    "Don't have an account? Create one below."
-    '</div>',
-    unsafe_allow_html=True
-)
+        st.rerun()
 
-if st.button(
-    "Create New Account",
-    use_container_width=True
-):
+
+st.divider()
+
+
+# Forgot Password
+st.write("**Forgot your password?**")
+
+if st.button("Forgot Password"):
+
+    st.info("Password recovery functionality will be added later.")
+
+
+# Registration
+st.write("**Don't have an account?**")
+
+if st.button("Register", use_container_width=True):
 
     st.switch_page("pages/register.py")
 
 
-# --------------------------------------------------
-# FOOTER
-# --------------------------------------------------
+st.divider()
 
-st.markdown("""
-<div class="footer-text">
-    © 2026 BizMind. All Rights Reserved.<br>
-    Intelligent Decisions. Smarter Business.
-</div>
-""", unsafe_allow_html=True)
+st.caption("© 2026 VentureMind. All Rights Reserved.")

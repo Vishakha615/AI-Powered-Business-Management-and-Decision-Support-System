@@ -3,30 +3,88 @@ import streamlit as st
 from utils.helpers import get_table_data
 
 
-# Check supplier login
+# Page Configuration
+st.set_page_config(
+    page_title="Supplier Dashboard | VentureMind",
+    page_icon="🏭",
+    layout="wide"
+)
+
+
+# Check Supplier Login
 if not st.session_state.get("logged_in"):
     st.warning("Please log in first.")
     st.switch_page("pages/login.py")
+    st.stop()
 
 if st.session_state.get("role", "").lower() != "supplier":
     st.error("You do not have permission to access this page.")
     st.stop()
 
 
-# Dashboard heading
+# Load Database Records
 username = st.session_state.get("username", "Supplier")
 
-st.title("🏭 Supplier Dashboard")
-st.subheader(f"Welcome, {username}!")
-st.write("Welcome to your VentureMind supplier workspace.")
-
-st.divider()
-
-
-# Load database records
 suppliers = get_table_data("suppliers")
 products = get_table_data("products")
 inventory = get_table_data("inventory")
+
+
+# Dashboard Styling
+st.markdown("""
+<style>
+
+    .main {
+        background-color: #f4f8fc;
+    }
+
+    .block-container {
+        padding-top: 1.5rem;
+    }
+
+    h1, h2, h3 {
+        color: #123b66;
+        font-weight: 700;
+    }
+
+    div[data-testid="stMetric"] {
+        background-color: white;
+        padding: 18px;
+        border-radius: 12px;
+        border: 1px solid #d9e5f2;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+
+    div[data-testid="stMetricLabel"] {
+        color: #42617f;
+        font-weight: 600;
+    }
+
+    div[data-testid="stMetricValue"] {
+        color: #123b66;
+        font-weight: 700;
+    }
+
+</style>
+""", unsafe_allow_html=True)
+
+
+# Dashboard Header
+col1, col2 = st.columns([4, 1])
+
+with col1:
+    st.title("🏭 VentureMind")
+    st.subheader("Supplier Dashboard")
+    st.write(f"Welcome back, **{username}!**")
+    st.caption("Supplier Workspace | Business Management System")
+
+with col2:
+    st.write("")
+    if st.button("🚪 Logout", use_container_width=True):
+        st.session_state.clear()
+        st.switch_page("pages/login.py")
+
+st.divider()
 
 
 # Dashboard Overview
@@ -43,7 +101,6 @@ with col2:
 with col3:
     st.metric("Inventory Records", len(inventory))
 
-
 st.divider()
 
 
@@ -58,7 +115,6 @@ if not suppliers.empty:
     )
 else:
     st.info("No supplier records are currently available.")
-
 
 st.divider()
 
@@ -75,7 +131,6 @@ if not products.empty:
 else:
     st.info("No product records are currently available.")
 
-
 st.divider()
 
 
@@ -91,19 +146,14 @@ if not inventory.empty:
 else:
     st.info("No inventory records are currently available.")
 
-
 st.divider()
 
 
 # Refresh Dashboard
-if st.button("🔄 Refresh Dashboard"):
+if st.button("🔄 Refresh Dashboard", use_container_width=True):
     st.rerun()
 
 
-# Logout
-if st.button("🚪 Logout"):
-    st.session_state.clear()
-    st.switch_page("pages/login.py")
-
-
+# Footer
+st.divider()
 st.caption("© 2026 VentureMind. All Rights Reserved.")
