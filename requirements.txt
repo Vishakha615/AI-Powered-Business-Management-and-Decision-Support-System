@@ -1,9 +1,9 @@
 mysql-connector-python
 python-dotenv
-streamlit
+streamlit>=1.45
 pandas
 numpy
-streamlit
+streamlit>=1.45
 pandas
 numpy
 scikit-learn==1.7.2
