@@ -62,6 +62,12 @@ def dashboard_page():
 
 # Application Pages
 
+home_page = st.Page(
+    "pages/home.py",
+    title="Home",
+    icon="🏠",
+    default=True
+)
 
 
 login_page = st.Page(
