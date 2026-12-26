@@ -7,7 +7,7 @@ from utils.helpers import get_table_data
 
 # Main Page Configuration
 st.set_page_config(
-    page_title="VentureMind",
+    page_title="BizMind | Business Intelligence",
     page_icon="📈",
     layout="wide"
 )
@@ -16,7 +16,7 @@ st.set_page_config(
 # Existing Dashboard
 def dashboard_page():
 
-    st.title("🚀 VentureMind")
+    st.title("🚀 BizMind")
     st.subheader("Business Intelligence & Analytics Platform")
 
     st.sidebar.title("Navigation")
@@ -62,11 +62,17 @@ def dashboard_page():
 
 # Application Pages
 
+home_page = st.Page(
+    "pages/home.py",
+    title="Home",
+    icon="🏠",
+    default=True
+)
+
 login_page = st.Page(
     "pages/login.py",
     title="Login",
-    icon="🔐",
-    default=True
+    icon="🔐"
 )
 
 register_page = st.Page(
@@ -110,6 +116,7 @@ supplier_page = st.Page(
 
 navigation = st.navigation(
     [
+        home_page,
         login_page,
         register_page,
         dashboard,
